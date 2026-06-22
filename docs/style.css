@@ -1,6 +1,16 @@
 /* MET mock test — visual style cloned from the reference demo snapshots
    (heading bars #bcdef5, option panels #F0F8FF, timer #009933, IDs #C00000). */
 * { box-sizing: border-box; }
+.backend-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: #fff7e6; border-bottom: 1px solid #ffd27f; color: #7a4f00;
+  padding: 8px 16px; font-size: 13px;
+}
+.backend-banner button {
+  border: none; background: none; color: #7a4f00; font-size: 18px; line-height: 1;
+  cursor: pointer; padding: 0 4px;
+}
+.backend-banner button:hover { color: #C00000; }
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;

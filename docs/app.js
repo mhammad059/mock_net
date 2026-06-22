@@ -609,8 +609,20 @@ function handleHash() {
 }
 
 // ---------- auth ----------
+function showBackendBanner() { $('backendBanner').classList.remove('hidden'); }
+function hideBackendBanner() { $('backendBanner').classList.add('hidden'); }
+
+// reject if a promise doesn't settle in time (so a hung backend still falls back)
+function withTimeout(promise, ms) {
+  return Promise.race([
+    promise,
+    new Promise((_r, reject) => setTimeout(() => reject(new Error('timeout')), ms)),
+  ]);
+}
+
 function refreshAuthUI(user) {
   currentUser = user;
+  if (user) hideBackendBanner();   // a live session means the backend is reachable
   $('studentId').textContent = user ? (user.email || 'Signed in') : 'Guest';
   $('authBtn').textContent = user ? 'Sign out' : 'Sign in';
   // if the logs screen is open, re-render it for the new auth state
@@ -654,7 +666,10 @@ async function submitAuth() {
     else await DB.signIn(email, pw);
     closeAuthModal();        // onAuthChange refreshes the UI
   } catch (e) {
-    $('authErr').textContent = (e && e.message) || 'Authentication failed.';
+    const msg = (e && e.message) || 'Authentication failed.';
+    $('authErr').textContent = /fetch|network|load failed|timeout/i.test(msg)
+      ? 'Accounts are temporarily unavailable. Please try again later.'
+      : msg;
   } finally {
     $('authSubmit').disabled = false;
   }
@@ -700,8 +715,11 @@ window.addEventListener('DOMContentLoaded', () => {
 
   // auth
   refreshAuthUI(null);
-  DB.getUser().then(refreshAuthUI);          // restore an existing session
+  withTimeout(DB.getUser(), 8000)
+    .then(refreshAuthUI)                     // restore an existing session
+    .catch(() => showBackendBanner());       // paused/unreachable -> graceful notice
   DB.onAuthChange(refreshAuthUI);            // react to sign in/out
+  $('backendBannerClose').addEventListener('click', hideBackendBanner);
   $('authBtn').addEventListener('click', async () => {
     if (currentUser) await DB.signOut(); else openAuthModal('signin');
   });

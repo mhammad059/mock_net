@@ -29,8 +29,13 @@
   window.DB = {
     // ----- auth -----
     async getUser() {
-      const { data } = await client.auth.getUser();
-      return data.user || null;
+      const { data, error } = await client.auth.getUser();
+      // A missing session just means "not signed in" -> null. Any other error
+      // (network down, project paused) is surfaced so the UI can show a fallback.
+      if (error && !/session|missing|not authenticated/i.test(error.message || '')) {
+        throw error;
+      }
+      return (data && data.user) || null;
     },
     onAuthChange(cb) {
       client.auth.onAuthStateChange((_event, session) => cb(session ? session.user : null));
