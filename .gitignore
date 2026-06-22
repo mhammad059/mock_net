@@ -1,0 +1,17 @@
+# Windows "downloaded from internet" metadata
+*:Zone.Identifier
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Legacy on-disk outputs from the old server.py backend (runs/reviews now in Supabase)
+logs/
+review/
+
+# Local Claude Code project instructions (not for the public repo)
+CLAUDE.md
+
+# Third-party reference material — kept locally, NOT published (trademark/copyright)
+net_demo/
+nbs/

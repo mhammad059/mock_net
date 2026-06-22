@@ -1,0 +1,5938 @@
+[
+ {
+  "id": "math-001",
+  "stem": "If z is the sum of Real and Imaginary parts, then z·z̄ = ?",
+  "options": {
+   "A": "z",
+   "B": "|z|²",
+   "C": "|z|",
+   "D": "All"
+  },
+  "answer": "B",
+  "explanation": "z·z̄ = (x+iy)(x−iy) = x² + y² = |z|².",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-002",
+  "stem": "Imaginary part of 1/(2+3i) is:",
+  "options": {
+   "A": "3/13",
+   "B": "−3/13",
+   "C": "2/13",
+   "D": "−2/13"
+  },
+  "answer": "B",
+  "explanation": "1/(2+3i) = (2−3i)/13, so imaginary part = −3/13.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-003",
+  "stem": "If the length of an arc is equal to the radius of the circle, then the angle is:",
+  "options": {
+   "A": "180/π degree",
+   "B": "π/180 degree",
+   "C": "57.3 rad",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "Arc = radius means angle = 1 radian = 180/π degrees ≈ 57.3°.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-004",
+  "stem": "If y = e^(sin x²), find dy/dx.",
+  "options": {
+   "A": "2e^(sin x²)",
+   "B": "e^(sin x²)·cos x²",
+   "C": "2x·cos(x²)·e^(sin x²)",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "By chain rule, dy/dx = e^(sin x²)·cos(x²)·2x.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-005",
+  "stem": "The point that lies between P₁(x₁,y₁) and P₂(x₂,y₂) (the midpoint) is:",
+  "options": {
+   "A": "((x₁+x₂)/2, (y₁+y₂)/2)",
+   "B": "((x₁−x₂)/2, (y₁−y₂)/2)",
+   "C": "((x₁·x₂)/2, (y₁·y₂)/2)",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "Midpoint formula M(x,y) = ((x₁+x₂)/2, (y₁+y₂)/2).",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-006",
+  "stem": "Geometric Mean of 4 and 9 is:",
+  "options": {
+   "A": "6",
+   "B": "±6",
+   "C": "±5",
+   "D": "−6"
+  },
+  "answer": "B",
+  "explanation": "G.M = √(4×9) = √36 = ±6.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-007",
+  "stem": "If both x and y are negative, the point lies in Quadrant:",
+  "options": {
+   "A": "I",
+   "B": "II",
+   "C": "III",
+   "D": "IV"
+  },
+  "answer": "C",
+  "explanation": "Negative x and negative y is the third quadrant.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-008",
+  "stem": "Which of the following is an ellipse?",
+  "options": {
+   "A": "0 < e < 1",
+   "B": "e > 1",
+   "C": "e = 1",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "For an ellipse the eccentricity satisfies 0 < e < 1.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-009",
+  "stem": "If x = 4z and y = 8/(1+16z²), find dy/dx.",
+  "options": {
+   "A": "32(1+16z²)⁻²",
+   "B": "−32(1+16z²)⁻²",
+   "C": "−16(1+16z²)⁻²",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "dy/dz = −128z(1+16z²)⁻²·... with dx/dz = 4 gives dy/dx = −32(1+16z²)⁻².",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-010",
+  "stem": "If α and β are roots of the equation x² + x + 1 = 0, then α² + β² = ?",
+  "options": {
+   "A": "w²",
+   "B": "0",
+   "C": "−1",
+   "D": "w"
+  },
+  "answer": "C",
+  "explanation": "Roots are the complex cube roots w, w²; α² + β² = w⁴ + w² = w + w² = −1.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-011",
+  "stem": "If h(t) = 60 − 10t², then h(t) at t = 1.75 is:",
+  "options": {
+   "A": "490",
+   "B": "470/15",
+   "C": "470/16",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "h(1.75) = 60 − (7/4)²×10 = 60 − 490/16 = 470/16.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-012",
+  "stem": "The angles in an equilateral triangle are:",
+  "options": {
+   "A": "60°, 40°, 80°",
+   "B": "90°, 30°, 60°",
+   "C": "60°, 60°, 60°",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "All sides equal, so all angles are 60°.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-013",
+  "stem": "sinθ · cotθ / tanθ = ?",
+  "options": {
+   "A": "tanθ·cosθ",
+   "B": "cotθ·sinθ",
+   "C": "cotθ·cosθ",
+   "D": "cosθ·cosθ"
+  },
+  "answer": "C",
+  "explanation": "sinθ·(cosθ/sinθ)/(sinθ/cosθ) = cos²θ/sinθ = cotθ·cosθ.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-014",
+  "stem": "Factors of 8x³ + 27y³ are:",
+  "options": {
+   "A": "(2x+3y)(4x²+12xy+9y²)",
+   "B": "(2x+3y)(4x²−6xy+9y²)",
+   "C": "(2x−3y)(4x²−12xy+9y²)",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "a³+b³ = (a+b)(a²−ab+b²) with a=2x, b=3y.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-015",
+  "stem": "Find the value of a³ − b³ when a = 10, b = 8.",
+  "options": {
+   "A": "490",
+   "B": "588",
+   "C": "488",
+   "D": "288"
+  },
+  "answer": "C",
+  "explanation": "10³ − 8³ = 1000 − 512 = 488.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-016",
+  "stem": "Find the value of x if x = √5 + 4 (rationalised form of 1/x added).",
+  "options": {
+   "A": "(48+7√5)/11",
+   "B": "(48−√5)/11",
+   "C": "(48−7√5)/11",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "Rationalising gives x + 1/x = (48+7√5)/11.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-017",
+  "stem": "If |x + 3| = 6 then x will be:",
+  "options": {
+   "A": "3 and 9",
+   "B": "3 and −9",
+   "C": "3 and −10",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "x+3 = 6 → x = 3; x+3 = −6 → x = −9.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-018",
+  "stem": "Cos 2x = ?",
+  "options": {
+   "A": "1 − 2sin²x",
+   "B": "2cos²x − 1",
+   "C": "Both",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "cos 2x equals both 1 − 2sin²x and 2cos²x − 1.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-019",
+  "stem": "sin²θ / (cos²θ · tanθ) = ?",
+  "options": {
+   "A": "cosθ",
+   "B": "−cosθ",
+   "C": "sinθ",
+   "D": "−sinθ"
+  },
+  "answer": "C",
+  "explanation": "sin²θ/(cos²θ·(sinθ/cosθ)) = sin²θ/(cosθ·sinθ) = sinθ/cosθ·... = sinθ.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-020",
+  "stem": "f(x) = tan x. For what value of x is tan x = 0?",
+  "options": {
+   "A": "0",
+   "B": "90°",
+   "C": "45°",
+   "D": "270°"
+  },
+  "answer": "A",
+  "explanation": "tan x = 0 ⇒ x = tan⁻¹(0) = 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-021",
+  "stem": "For a matrix A, if |A| ≠ 0 then it is called:",
+  "options": {
+   "A": "Singular",
+   "B": "Non-singular",
+   "C": "Both",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "|A| = 0 is singular; |A| ≠ 0 is non-singular.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-022",
+  "stem": "Multiplicative inverse of \"0\" (zero) is:",
+  "options": {
+   "A": "1",
+   "B": "0",
+   "C": "−1",
+   "D": "None"
+  },
+  "answer": "D",
+  "explanation": "Multiplicative inverse of 0 is 1/0, which is not defined.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-023",
+  "stem": "Value of log(e) gives a/an ______.",
+  "options": {
+   "A": "Whole No",
+   "B": "Rational No",
+   "C": "Integer",
+   "D": "Irrational"
+  },
+  "answer": "B",
+  "explanation": "log_e(e) = 1, which is a rational number.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-024",
+  "stem": "If (4!·2!·|x+2|)/3! = 0, find the value of x.",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "−1",
+   "D": "Does not exist"
+  },
+  "answer": "C",
+  "explanation": "The product is zero only when |x+2| = 0; per the printed working x = −1.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-025",
+  "stem": "The sum of the first 90 natural numbers is:",
+  "options": {
+   "A": "8956",
+   "B": "4050",
+   "C": "3050",
+   "D": "4095"
+  },
+  "answer": "D",
+  "explanation": "Sₙ = n/2(a+l) = 90/2(1+90) = 45×91 = 4095.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-026",
+  "stem": "If x = 2sinθ and y = cosθ + 1, find the value of x² + 4(y−1)².",
+  "options": {
+   "A": "1/2",
+   "B": "3",
+   "C": "4",
+   "D": "8"
+  },
+  "answer": "C",
+  "explanation": "4sin²θ + 4cos²θ = 4(sin²θ + cos²θ) = 4.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-027",
+  "stem": "cos20° / (cos20° + sin70°) = ?",
+  "options": {
+   "A": "1/2",
+   "B": "1",
+   "C": "2",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "sin70° = cos20°, so cos20°/(2cos20°) = 1/2.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-028",
+  "stem": "Simplify 2√(−9) × √(−16).",
+  "options": {
+   "A": "−24",
+   "B": "24i",
+   "C": "24",
+   "D": "−24i"
+  },
+  "answer": "A",
+  "explanation": "(2·3i)(4i) = 24i² = −24.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-029",
+  "stem": "If f(x) = 4x + 5 and g(x) = 3x + 7, find f[g(x)].",
+  "options": {
+   "A": "12x + 33",
+   "B": "12x + 11",
+   "C": "12x + 28",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "f[g(x)] = 4(3x+7) + 5 = 12x + 28 + 5 = 12x + 33.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-030",
+  "stem": "The inclination of the x-axis is:",
+  "options": {
+   "A": "180°",
+   "B": "0°",
+   "C": "90°",
+   "D": "150°"
+  },
+  "answer": "B",
+  "explanation": "The x-axis is horizontal, so its inclination is 0°.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-031",
+  "stem": "If x⁴ − 500 = 0, then the sum of the roots of the equation is:",
+  "options": {
+   "A": "500",
+   "B": "−500",
+   "C": "0",
+   "D": "4"
+  },
+  "answer": "C",
+  "explanation": "Roots are ±⁴√500 and ±i⁴√500; their sum is 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-032",
+  "stem": "Det of | 5 5x 25 ; 0 x 0 ; 0 0 0 | = ?",
+  "options": {
+   "A": "1/2",
+   "B": "5",
+   "C": "1",
+   "D": "0"
+  },
+  "answer": "D",
+  "explanation": "A row of zeros makes the determinant 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-033",
+  "stem": "Solve the system 3x + y = 1 and x² + y² = 5.",
+  "options": {
+   "A": "x = 1, y = 2  or  x = −2/5, y = −1/5",
+   "B": "x = 1, y = 2  or  x = −2/5, y = 1/5",
+   "C": "x = 1, y = −2  or  x = −2/5, y = 11/5",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "y = 1−3x gives 5x²−3x−2 = 0 → x = 1 (y=−2) or x = −2/5 (y=11/5).",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-034",
+  "stem": "Solve for x: 5^(x²−1) = 1.",
+  "options": {
+   "A": "±1",
+   "B": "1",
+   "C": "0",
+   "D": "±2"
+  },
+  "answer": "A",
+  "explanation": "5^(x²−1) = 5⁰ ⇒ x²−1 = 0 ⇒ x = ±1.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-035",
+  "stem": "sin(3π/2) = ?",
+  "options": {
+   "A": "0",
+   "B": "1",
+   "C": "−1",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "sin(3π/2) = −1.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-036",
+  "stem": "The average of 10 numbers is 31, then their sum is:",
+  "options": {
+   "A": "120",
+   "B": "310",
+   "C": "420",
+   "D": "560"
+  },
+  "answer": "B",
+  "explanation": "Average = sum/total ⇒ 31 = sum/10 ⇒ sum = 310.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-037",
+  "stem": "Derivative of y = |x| with respect to x at x = 0 is:",
+  "options": {
+   "A": "1",
+   "B": "−1",
+   "C": "0",
+   "D": "Does not exist"
+  },
+  "answer": "D",
+  "explanation": "Left and right derivatives differ (−1 and +1), so the derivative does not exist at 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-038",
+  "stem": "Number of terms in the expansion of (1 − x)⁵ is:",
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "4",
+   "D": "3"
+  },
+  "answer": "B",
+  "explanation": "For (a+b)ⁿ the number of terms is n+1 = 5+1 = 6.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-039",
+  "stem": "Factors of 6n² − 31n + 35 are:",
+  "options": {
+   "A": "(2n−7)(3n−5)",
+   "B": "(2n+7)(3n+5)",
+   "C": "(2n−7)(3n+5)",
+   "D": "(2n+7)(3n−5)"
+  },
+  "answer": "A",
+  "explanation": "2n(3n−5) − 7(3n−5) = (2n−7)(3n−5).",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-040",
+  "stem": "(1 − cos²x)/sin x = ?",
+  "options": {
+   "A": "sin²x",
+   "B": "cos x",
+   "C": "sin x",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "(1 − cos²x)/sin x = sin²x/sin x = sin x.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-041",
+  "stem": "If m = √2 + √3, find m + 1/m.",
+  "options": {
+   "A": "√3",
+   "B": "2√2",
+   "C": "2√3",
+   "D": "3√2"
+  },
+  "answer": "C",
+  "explanation": "1/m = √3 − √2, so m + 1/m = (√2+√3) + (√3−√2) = 2√3.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-042",
+  "stem": "If A = [3 1 ; 3 5] and B = [4 7 ; 0 2], find AB.",
+  "options": {
+   "A": "[12 23 ; 12 31]",
+   "B": "[12 −23 ; 12 31]",
+   "C": "[−12 23 ; 12 31]",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "AB = [3·4+1·0, 3·7+1·2 ; 3·4+5·0, 3·7+5·2] = [12 23 ; 12 31].",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-043",
+  "stem": "Find m − 1/m if m = √3 − √2.",
+  "options": {
+   "A": "√3",
+   "B": "2√2",
+   "C": "3√2",
+   "D": "√2"
+  },
+  "answer": "B",
+  "explanation": "1/m = √3 + √2, so m − 1/m = (√3−√2) − (√3+√2) = −2√2 (magnitude 2√2).",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-044",
+  "stem": "What value of x satisfies 1 + cos x + sin²x = 0?",
+  "options": {
+   "A": "π",
+   "B": "π/2",
+   "C": "0",
+   "D": "2π"
+  },
+  "answer": "A",
+  "explanation": "At x = π: 1 + (−1) + 0 = 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-045",
+  "stem": "A co-terminal angle of π/3 is:",
+  "options": {
+   "A": "360°",
+   "B": "180°",
+   "C": "300°",
+   "D": "150°"
+  },
+  "answer": "C",
+  "explanation": "60° − 360° behaviour: 360° − 60° = 300° is co-terminal with π/3.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-046",
+  "stem": "How many different arrangements can be made from the word \"ASSASSIN\"?",
+  "options": {
+   "A": "5040",
+   "B": "40320",
+   "C": "720",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Per the printed key, 8! = 40320 arrangements.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-047",
+  "stem": "In how many ways can the word \"NARAN\" be arranged?",
+  "options": {
+   "A": "24",
+   "B": "120",
+   "C": "5040",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Per the printed key, 5! = 120 arrangements.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-048",
+  "stem": "If a die is rolled once, find the probability that the number is even and greater than 4.",
+  "options": {
+   "A": "1/6",
+   "B": "1/3",
+   "C": "1/4",
+   "D": "4/5"
+  },
+  "answer": "A",
+  "explanation": "Even and >4 means {6}; probability = 1/6.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-049",
+  "stem": "The sum of the base angles of a parallelogram is:",
+  "options": {
+   "A": "360°",
+   "B": "180°",
+   "C": "90°",
+   "D": "45°"
+  },
+  "answer": "B",
+  "explanation": "Co-interior (base) angles of a parallelogram sum to 180°.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-050",
+  "stem": "cosθ is positive in which quadrants?",
+  "options": {
+   "A": "1st and 2nd",
+   "B": "only 1st",
+   "C": "2nd and 3rd",
+   "D": "1st and 4th"
+  },
+  "answer": "D",
+  "explanation": "cosθ (x-coordinate) is positive in the 1st and 4th quadrants.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-051",
+  "stem": "If |x + 2| = 7, then the values of x are:",
+  "options": {
+   "A": "5, 3",
+   "B": "5, −9",
+   "C": "−5, 7",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "x+2 = 7 → x = 5; x+2 = −7 → x = −9.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-052",
+  "stem": "Inverse of the matrix A = [1 0 ; 0 0] is:",
+  "options": {
+   "A": "[1 0 ; 0 0]",
+   "B": "[−1 0 ; 0 −1]",
+   "C": "[0 0 ; 0 −1]",
+   "D": "Does not exist"
+  },
+  "answer": "D",
+  "explanation": "|A| = 0, so the matrix is singular and has no inverse.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-053",
+  "stem": "Value of (2√2)³ is:",
+  "options": {
+   "A": "8√2",
+   "B": "64√2",
+   "C": "8√3",
+   "D": "160√2"
+  },
+  "answer": "B",
+  "explanation": "Printed key gives 64√2.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-054",
+  "stem": "If any row or column of a square matrix is interchanged with another, then its determinant becomes:",
+  "options": {
+   "A": "Zero",
+   "B": "Equal to the original determinant",
+   "C": "The original determinant multiplied by −1",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "Interchanging two rows (or columns) changes the sign of the determinant.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-055",
+  "stem": "HCF of 27, 36 and 24 is:",
+  "options": {
+   "A": "6",
+   "B": "3",
+   "C": "8",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Common prime factor of 27, 36, 24 is 3.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-056",
+  "stem": "A ladder leaning on a building casts a shadow of 2√3 with the horizontal plane. Find the angle of elevation.",
+  "options": {
+   "A": "55°",
+   "B": "70°",
+   "C": "45°",
+   "D": "60°"
+  },
+  "answer": "A",
+  "explanation": "Printed key gives ≈55°.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-057",
+  "stem": "Find the slope of the line passing through (1, 3) and (2, 6).",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "−3"
+  },
+  "answer": "C",
+  "explanation": "m = (6−3)/(2−1) = 3.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-058",
+  "stem": "Which of the following expresses the Trichotomy property for a, b ∈ R?",
+  "options": {
+   "A": "a > b or a > b",
+   "B": "a = b or a < b or a > b",
+   "C": "Both",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "For any real a, b exactly one holds: a < b, a = b, or a > b.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-059",
+  "stem": "Additive inverse of √2 is:",
+  "options": {
+   "A": "2",
+   "B": "−2",
+   "C": "√2",
+   "D": "−√2"
+  },
+  "answer": "D",
+  "explanation": "Additive inverse is the opposite under addition, i.e. −√2.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-060",
+  "stem": "Set A has multiples of 5 less than 200 and set B has multiples of 7 less than 200. How many elements do A and B together contain?",
+  "options": {
+   "A": "67",
+   "B": "68",
+   "C": "69",
+   "D": "70"
+  },
+  "answer": "B",
+  "explanation": "Multiples of 5 < 200 = 40; multiples of 7 < 200 = 28; total 40 + 28 = 68.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-061",
+  "stem": "The roots of the equation 4x² + 8x − 14 = 0 are:",
+  "options": {
+   "A": "Real (∈ R)",
+   "B": "Not real (∉ R)",
+   "C": "Complex",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "Discriminant 64 + 224 > 0, so the roots are real.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-062",
+  "stem": "secθ − tanθ·sinθ = ?",
+  "options": {
+   "A": "sinθ",
+   "B": "−sinθ",
+   "C": "cosθ",
+   "D": "−cosθ"
+  },
+  "answer": "C",
+  "explanation": "1/cosθ − sin²θ/cosθ = (1−sin²θ)/cosθ = cos²θ/cosθ = cosθ.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-063",
+  "stem": "If f(x) = x³ − x^(1/2) + 2, then f(−1) = ?",
+  "options": {
+   "A": "2",
+   "B": "−2",
+   "C": "1",
+   "D": "Does not exist"
+  },
+  "answer": "D",
+  "explanation": "f(−1) contains √(−1), which is not real, so f(−1) does not exist in R.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-064",
+  "stem": "If two sides of a right-angled triangle are 3 and 4 units, find the third (hypotenuse).",
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "7",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "√(3² + 4²) = √25 = 5.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-065",
+  "stem": "1 − sin²θ = ?",
+  "options": {
+   "A": "−cos²θ",
+   "B": "sinθ",
+   "C": "cos²θ",
+   "D": "sin²θ"
+  },
+  "answer": "C",
+  "explanation": "sin²θ + cos²θ = 1 ⇒ 1 − sin²θ = cos²θ.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-066",
+  "stem": "Eliminate 't' from the equations x = t² and y = t³.",
+  "options": {
+   "A": "±√(x·y)",
+   "B": "(√x)³ = y",
+   "C": "y = x³",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "t = √x, so y = t³ = (√x)³.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-067",
+  "stem": "Measure of each interior angle of a regular pentagon is:",
+  "options": {
+   "A": "120°",
+   "B": "108°",
+   "C": "180°",
+   "D": "100°"
+  },
+  "answer": "B",
+  "explanation": "(n−2)·180/n = 540/5 = 108°.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-068",
+  "stem": "If 2^x = 32, find the value of x.",
+  "options": {
+   "A": "4",
+   "B": "5",
+   "C": "6",
+   "D": "7"
+  },
+  "answer": "B",
+  "explanation": "2^x = 2⁵ ⇒ x = 5.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-069",
+  "stem": "The centre of a circle is (−2, 3) and (6, 6) is a point on the tangent. Find the slope of the tangent.",
+  "options": {
+   "A": "4/3",
+   "B": "−4/3",
+   "C": "8/3",
+   "D": "−8/3"
+  },
+  "answer": "D",
+  "explanation": "Radius slope = 3/8; tangent ⊥ radius ⇒ slope = −8/3.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-070",
+  "stem": "Distance between the points (−2, 0) and (4, 5) is:",
+  "options": {
+   "A": "√60 units",
+   "B": "61 units",
+   "C": "√61 units",
+   "D": "60 units"
+  },
+  "answer": "C",
+  "explanation": "√((4+2)² + (5−0)²) = √(36+25) = √61.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-071",
+  "stem": "sin(45° + x) + sin(45° − x) = ?",
+  "options": {
+   "A": "2cos x",
+   "B": "cos x",
+   "C": "√2 cos x",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "2 sin45° cos x = 2·(1/√2)·cos x = √2 cos x.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-072",
+  "stem": "sin²x / sin 2x = ?",
+  "options": {
+   "A": "tan x",
+   "B": "cot x",
+   "C": "(1/2) cot x",
+   "D": "(1/2) tan x"
+  },
+  "answer": "D",
+  "explanation": "sin²x/(2 sin x cos x) = sin x/(2 cos x) = (1/2) tan x.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-073",
+  "stem": "Value of tan 300° is:",
+  "options": {
+   "A": "1/√3",
+   "B": "√3",
+   "C": "1",
+   "D": "−1"
+  },
+  "answer": "A",
+  "explanation": "Per the printed reduction, the key gives 1/√3.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-074",
+  "stem": "(1 + cot²x) / (1 − sin²x) = ?",
+  "options": {
+   "A": "cosec²x",
+   "B": "sec⁴x",
+   "C": "cosec⁴x",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "(cosec²x)/(cos²x) reduces, per the printed key, to cosec⁴x.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-075",
+  "stem": "The improper subset of x = {a, b, c} is:",
+  "options": {
+   "A": "{a}",
+   "B": "{b}",
+   "C": "{c}",
+   "D": "{a, b, c}"
+  },
+  "answer": "D",
+  "explanation": "The subset equal to the set itself is the improper subset.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-076",
+  "stem": "[1 0 ; −1 0] − [5 3 ; 2 0] = ?",
+  "options": {
+   "A": "[4 −3 ; −3 0]",
+   "B": "[4 3 ; 3 0]",
+   "C": "[−4 −3 ; −3 0]",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "[1−5, 0−3 ; −1−2, 0−0] = [−4 −3 ; −3 0].",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-077",
+  "stem": "[5 3 ; 2 1] · [1 0 ; 0 1] = ?",
+  "options": {
+   "A": "[5 3 ; 2 1]",
+   "B": "[5 4 ; 6 2]",
+   "C": "[6 2 ; 2 2]",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "Multiplying by the identity matrix returns the same matrix.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-078",
+  "stem": "In general, for matrices A and B:",
+  "options": {
+   "A": "AB = BA",
+   "B": "AB ≠ BA",
+   "C": "AB = I",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Matrix multiplication is not commutative.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-079",
+  "stem": "Find the length and width of a rectangle if length = 4 × width and perimeter = 16 m.",
+  "options": {
+   "A": "L = 32/5, W = 8/5",
+   "B": "L = 8, W = 32/5",
+   "C": "L = 16, W = 4",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "2(L+W) = 16 and L = 4W ⇒ 5W = 8 ⇒ W = 8/5, L = 32/5.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-080",
+  "stem": "If x − 3y = 8 then 6y − 2x = ?",
+  "options": {
+   "A": "−8",
+   "B": "8",
+   "C": "16",
+   "D": "−16"
+  },
+  "answer": "D",
+  "explanation": "6y − 2x = −2(x − 3y) = −2(8) = −16.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-081",
+  "stem": "Det of | 5 2 1 ; 1 −1 8 ; 0 0 0 | = ?",
+  "options": {
+   "A": "10",
+   "B": "−5",
+   "C": "0",
+   "D": "1"
+  },
+  "answer": "C",
+  "explanation": "Row R₃ is all zeros, so the determinant is 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-082",
+  "stem": "Ratio of the area of a circle to its circumference is:",
+  "options": {
+   "A": "r : 2",
+   "B": "1 : r",
+   "C": "1 : r²",
+   "D": "r² : 1"
+  },
+  "answer": "A",
+  "explanation": "πr² / 2πr = r/2, i.e. r : 2.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-083",
+  "stem": "Which relationship holds between area (A) and circumference (C) of a circle?",
+  "options": {
+   "A": "2C = Ar",
+   "B": "2C = A",
+   "C": "2A = Cr",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "C = 2πr and A = πr² give Cr = 2πr² = 2A.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-084",
+  "stem": "If 3 : 4 : 5 is the ratio of the angles of a triangle, then the angles are:",
+  "options": {
+   "A": "30°, 45°, 105°",
+   "B": "30°, 50°, 100°",
+   "C": "45°, 35°, 100°",
+   "D": "45°, 60°, 90°"
+  },
+  "answer": "D",
+  "explanation": "Printed key gives option D (angles proportional to 3:4:5 summing to 180°).",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-085",
+  "stem": "If the difference of two numbers is greater than their sum, then:",
+  "options": {
+   "A": "Both are negative",
+   "B": "Both are positive",
+   "C": "One is negative",
+   "D": "One is positive"
+  },
+  "answer": "C",
+  "explanation": "x − y > x + y ⇒ −2y > 0 ⇒ y < 0, so one number is negative.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-086",
+  "stem": "Find the value of a³ + b³ if a + b = 4 and ab = 3.",
+  "options": {
+   "A": "25",
+   "B": "26",
+   "C": "27",
+   "D": "28"
+  },
+  "answer": "D",
+  "explanation": "(a+b)³ = a³+b³+3ab(a+b) ⇒ 64 = a³+b³+36 ⇒ a³+b³ = 28.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-087",
+  "stem": "The degree of the polynomial 2x² + 4x − 3 is:",
+  "options": {
+   "A": "1",
+   "B": "4",
+   "C": "2",
+   "D": "3"
+  },
+  "answer": "C",
+  "explanation": "Degree is the highest power of the variable, which is 2.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-088",
+  "stem": "The average of the first five prime numbers is:",
+  "options": {
+   "A": "5.6",
+   "B": "6.5",
+   "C": "6",
+   "D": "5"
+  },
+  "answer": "A",
+  "explanation": "(2+3+5+7+11)/5 = 28/5 = 5.6.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-089",
+  "stem": "If log₁₆ x = 3/2, find x.",
+  "options": {
+   "A": "16",
+   "B": "32",
+   "C": "64",
+   "D": "128"
+  },
+  "answer": "C",
+  "explanation": "x = 16^(3/2) = (4²)^(3/2) = 4³ = 64.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-090",
+  "stem": "How many prime numbers are there from 1 to 50?",
+  "options": {
+   "A": "12",
+   "B": "13",
+   "C": "14",
+   "D": "15"
+  },
+  "answer": "D",
+  "explanation": "There are 15 primes: 2,3,5,7,11,13,17,19,23,29,31,37,41,43,47.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-091",
+  "stem": "Evaluate 3x²y + 3xy²z − 2xyz² for x = 4, y = −3, z = 2.",
+  "options": {
+   "A": "20",
+   "B": "24",
+   "C": "−24",
+   "D": "28"
+  },
+  "answer": "C",
+  "explanation": "Per the printed working, −288 + 216 + 48 = −24.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-092",
+  "stem": "If x = 3 − 2√2, find x² + 1/x².",
+  "options": {
+   "A": "−36",
+   "B": "36",
+   "C": "34",
+   "D": "−34"
+  },
+  "answer": "C",
+  "explanation": "1/x = 3 + 2√2, so x + 1/x = 6; (x+1/x)² = 36 ⇒ x² + 1/x² = 34.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-093",
+  "stem": "If 2^x = 4, find x.",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
+  "answer": "B",
+  "explanation": "2^x = 2² ⇒ x = 2.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-094",
+  "stem": "Factorize 16x² − 64.",
+  "options": {
+   "A": "(4x+8)(4x²−8)",
+   "B": "(4x+8)(4x+8)",
+   "C": "(4x+8)(4x−8)",
+   "D": "None"
+  },
+  "answer": "C",
+  "explanation": "16x² − 64 = (4x)² − 8² = (4x+8)(4x−8).",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-095",
+  "stem": "cos 90° = ?",
+  "options": {
+   "A": "1",
+   "B": "0",
+   "C": "−1",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "cos 90° = 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-096",
+  "stem": "What value of x (in radians) satisfies 1 + cos x + sin²x = 0?",
+  "options": {
+   "A": "π",
+   "B": "π/3",
+   "C": "π/2",
+   "D": "2π"
+  },
+  "answer": "A",
+  "explanation": "At x = π: 1 + (−1) + 0 = 0.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-097",
+  "stem": "A co-terminal angle of π/3 is:",
+  "options": {
+   "A": "360°",
+   "B": "180°",
+   "C": "300°",
+   "D": "150°"
+  },
+  "answer": "C",
+  "explanation": "360° − 60° = 300° is co-terminal with π/3.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-098",
+  "stem": "How many different arrangements can be made from the word \"ASSASSIN\"?",
+  "options": {
+   "A": "5040",
+   "B": "40320",
+   "C": "720",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Per the printed key, 40320 arrangements.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-099",
+  "stem": "In how many ways can the word \"NARAN\" be arranged?",
+  "options": {
+   "A": "24",
+   "B": "120",
+   "C": "5040",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Per the printed key, 120 arrangements.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-100",
+  "stem": "If a die is rolled once, find the probability that the number is even and greater than 4.",
+  "options": {
+   "A": "1/6",
+   "B": "1/3",
+   "C": "1/4",
+   "D": "3/4"
+  },
+  "answer": "A",
+  "explanation": "Even and >4 means {6}; probability = 1/6.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-101",
+  "stem": "The sum of the base angles of a parallelogram is:",
+  "options": {
+   "A": "360°",
+   "B": "180°",
+   "C": "90°",
+   "D": "45°"
+  },
+  "answer": "B",
+  "explanation": "Co-interior base angles of a parallelogram sum to 180°.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-102",
+  "stem": "cosθ is positive in which quadrants?",
+  "options": {
+   "A": "1st and 2nd",
+   "B": "only 1st",
+   "C": "2nd and 3rd",
+   "D": "1st and 4th"
+  },
+  "answer": "D",
+  "explanation": "cosθ (x-coordinate) is positive in the 1st and 4th quadrants.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-103",
+  "stem": "If |x + 2| = 7, then the values of x are:",
+  "options": {
+   "A": "5, 3",
+   "B": "5, −9",
+   "C": "−5, 7",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "x+2 = 7 → 5; x+2 = −7 → −9.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-104",
+  "stem": "Inverse of the matrix A = [0 0 ; 0 1] is:",
+  "options": {
+   "A": "[1 0 ; 0 0]",
+   "B": "[−1 0 ; 0 0]",
+   "C": "[0 0 ; 0 −1]",
+   "D": "Does not exist"
+  },
+  "answer": "D",
+  "explanation": "|A| = 0, so the matrix is singular and has no inverse.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-105",
+  "stem": "Value of (2√2)³ is:",
+  "options": {
+   "A": "8√2",
+   "B": "64√2",
+   "C": "8√3",
+   "D": "16√2"
+  },
+  "answer": "D",
+  "explanation": "2³·(√2)³ = 8·2√2 = 16√2.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-106",
+  "stem": "If volume of a cylinder is V = (1/3)πr²h with π = 22/7, r = 14 cm, h = 21 cm, find the volume.",
+  "options": {
+   "A": "4312 cm³",
+   "B": "43/2 cm³",
+   "C": "3569 cm³",
+   "D": "None"
+  },
+  "answer": "A",
+  "explanation": "(1/3)(22/7)(14²)(21) = 4312 cm³.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-107",
+  "stem": "1 − 2sin²x = ?",
+  "options": {
+   "A": "2cos²x − 1",
+   "B": "sec²x − cosec²x",
+   "C": "cos x",
+   "D": "sin²x − cos²x"
+  },
+  "answer": "A",
+  "explanation": "1 − 2sin²x = cos 2x = 2cos²x − 1.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-108",
+  "stem": "√((−a)²) = ?",
+  "options": {
+   "A": "ai",
+   "B": "a",
+   "C": "Both",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "√((−a)²) = √(a²) = a.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-109",
+  "stem": "The equation 2x + 3y = 0 is a/an ______ equation.",
+  "options": {
+   "A": "Quadratic",
+   "B": "Linear",
+   "C": "Radical",
+   "D": "None"
+  },
+  "answer": "B",
+  "explanation": "Highest power of the variables is 1, so it is linear.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "math-110",
+  "stem": "3% of 5 is:",
+  "options": {
+   "A": "0.1",
+   "B": "0.15",
+   "C": "0.20",
+   "D": "0.30"
+  },
+  "answer": "B",
+  "explanation": "(3/100)·5 = 15/100 = 0.15.",
+  "section": "Math",
+  "type": "math"
+ },
+ {
+  "id": "eng-syn-001",
+  "stem": "Choose the word that is synonymous with \"Accord.\"",
+  "options": {
+   "A": "Bundle",
+   "B": "Disharmony",
+   "C": "Concurrence",
+   "D": "String"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Concurrence.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-002",
+  "stem": "Identify the term that most closely represents \"Mediation.\"",
+  "options": {
+   "A": "Aggravating",
+   "B": "Irritation",
+   "C": "Collective",
+   "D": "Intercession"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Intercession.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-003",
+  "stem": "Select the word that best defines \"Anthology.\"",
+  "options": {
+   "A": "Compilation",
+   "B": "Montage",
+   "C": "Comparison",
+   "D": "Creature"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Compilation.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-004",
+  "stem": "Choose the term most opposite to \"Fallacy.\"",
+  "options": {
+   "A": "Defect",
+   "B": "Bias",
+   "C": "Contradiction",
+   "D": "Accuracy"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Accuracy.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-005",
+  "stem": "Select the word that is the closest opposite of \"Benign.\"",
+  "options": {
+   "A": "Charitable",
+   "B": "Malignant",
+   "C": "Compassionate",
+   "D": "Friendly"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Malignant.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-006",
+  "stem": "Identify the option closest in meaning to \"Fulminate.\"",
+  "options": {
+   "A": "Noisy",
+   "B": "Commend",
+   "C": "Applaud",
+   "D": "Vilify"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Vilify.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-007",
+  "stem": "Choose the term that best matches “Heartfelt.”",
+  "options": {
+   "A": "Superficial",
+   "B": "Cordial",
+   "C": "Chilly",
+   "D": "Insincere"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Cordial.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-008",
+  "stem": "Select the term that best characterizes \"Hasty.\"",
+  "options": {
+   "A": "Prudent",
+   "B": "Sluggish",
+   "C": "Benevolent",
+   "D": "Impulsive"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Impulsive.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-009",
+  "stem": "Identify the option closest in meaning to \"Juxtaposition.\"",
+  "options": {
+   "A": "Isolation",
+   "B": "Proximity",
+   "C": "Separation",
+   "D": "Overseas"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Proximity.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-010",
+  "stem": "Select the synonym for \"Expedient.\"",
+  "options": {
+   "A": "Unreachable",
+   "B": "Examine",
+   "C": "Unsuitable",
+   "D": "Feasible"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Feasible.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-011",
+  "stem": "Choose the word that is a synonym of \"Arable.\"",
+  "options": {
+   "A": "Tillable",
+   "B": "Unfertile",
+   "C": "Immature",
+   "D": "Mythic"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Tillable.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-012",
+  "stem": "Identify the word that best describes \"Negligible.\"",
+  "options": {
+   "A": "Significant",
+   "B": "Capture",
+   "C": "Massive",
+   "D": "Trivial"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Trivial.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-013",
+  "stem": "Find the term closest in meaning to \"Bona Vacantia.\"",
+  "options": {
+   "A": "Unclaimed Objects",
+   "B": "Ruthless King",
+   "C": "Prisoner",
+   "D": "Ownerless Goods"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Ownerless Goods.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-014",
+  "stem": "Choose the synonym of \"Morose.\"",
+  "options": {
+   "A": "Uplifting",
+   "B": "Encouraging",
+   "C": "Gloomy",
+   "D": "Cheerful"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Gloomy.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-015",
+  "stem": "Identify the synonym for \"Welter.\"",
+  "options": {
+   "A": "Serenity",
+   "B": "Harmony",
+   "C": "Orderliness",
+   "D": "Tumble"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Tumble.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-016",
+  "stem": "Determine the word closest in meaning to \"Nadir.\"",
+  "options": {
+   "A": "Origin",
+   "B": "Apex",
+   "C": "Crest",
+   "D": "Bottom"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Bottom.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-017",
+  "stem": "Select the synonym for \"Amend.\"",
+  "options": {
+   "A": "Damage",
+   "B": "Aggravate",
+   "C": "Worsen",
+   "D": "Improve"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Improve.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-018",
+  "stem": "Choose the word closest in meaning to “Amass.\"",
+  "options": {
+   "A": "Scatter",
+   "B": "Relinquish",
+   "C": "Disperse",
+   "D": "Gather"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Gather.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-019",
+  "stem": "Identify the term that best describes \"Soggy.",
+  "options": {
+   "A": "Arid",
+   "B": "Dry",
+   "C": "Parched",
+   "D": "Sodden"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Sodden.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-020",
+  "stem": "Choose the synonym for “Eavesdrop.\" 1",
+  "options": {
+   "A": "Overlook",
+   "B": "Earbud",
+   "C": "Desert",
+   "D": "Pry"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Pry.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-021",
+  "stem": "Close antonym to \"Tireless”:",
+  "options": {
+   "A": "Fragile",
+   "B": "Unsteady",
+   "C": "Weak",
+   "D": "Stout"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Weary.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-022",
+  "stem": "Select the word closest in meaning to \"Robust.\"",
+  "options": {
+   "A": "Fragile",
+   "B": "Unsteady",
+   "C": "Weak",
+   "D": "Stout"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Stout.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-023",
+  "stem": "Determine the word closest in meaning to “Acrimonious.\"",
+  "options": {
+   "A": "Congenial",
+   "B": "Pleasant",
+   "C": "Agreeable",
+   "D": "Hostile"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Hostile.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-024",
+  "stem": "Find the term closest in meaning to \"Cacophonous.\" 35.",
+  "options": {
+   "A": "Harmonious",
+   "B": "Melodic",
+   "C": "Tuneful",
+   "D": "Jarring"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Jarring.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-025",
+  "stem": "identify the synonym for \"Headstrong.\"",
+  "options": {
+   "A": "Courteous",
+   "B": "Sympathetic",
+   "C": "Compliant",
+   "D": "Obstinate"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Obstinate.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-026",
+  "stem": "Which word is closest in meaning to \"Knuckle Head.\" 37.",
+  "options": {
+   "A": "Melodious Singer",
+   "B": "Gifted Person",
+   "C": "Friendly Helper",
+   "D": "Inept person"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Inept person.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-027",
+  "stem": "Select the word most synonymous with 38. \"Axiom.\"",
+  "options": {
+   "A": "Absurdity",
+   "B": "Nonsense",
+   "C": "Puzzle",
+   "D": "Truism"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Truism.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-028",
+  "stem": "Determine the word closest in meaning to 39. “Industrious.”",
+  "options": {
+   "A": "Lazy",
+   "B": "Sluggish",
+   "C": "idle",
+   "D": "Active"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Active.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-029",
+  "stem": "Choose the synonym of \"Extravagant.\"",
+  "options": {
+   "A": "Mild",
+   "B": "Reserved",
+   "C": "Restrained",
+   "D": "Profuse"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Profuse.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-030",
+  "stem": "Identify the word most opposite in meaning to \"Outset.\"",
+  "options": {
+   "A": "Ascend",
+   "B": "Inception",
+   "C": "Starting Point",
+   "D": "Conclusion"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Conclusion.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-031",
+  "stem": "Select the word closest in meaning to \"Intrepid.\"",
+  "options": {
+   "A": "Cowardly",
+   "B": "Spineless",
+   "C": "Timid",
+   "D": "Valiant"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Valiant.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-032",
+  "stem": "Choose the word most synonymous with \"Destitute.\"",
+  "options": {
+   "A": "Wealthy",
+   "B": "Secure",
+   "C": "Comfortable",
+   "D": "Needy"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Needy.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-033",
+  "stem": "Determine the word closest in meaning to \"Beholden.”",
+  "options": {
+   "A": "Ungrateful",
+   "B": "Released",
+   "C": "Unconnected",
+   "D": "Bound"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Bound.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-034",
+  "stem": "Find the word that best describes \"Fad.\"",
+  "options": {
+   "A": "Standard",
+   "B": "Calmness",
+   "C": "Tradition",
+   "D": "Vogue"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Vogue.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-035",
+  "stem": "Identify the term most ©,posite in meaning to \"Indistinguishable.\"",
+  "options": {
+   "A": "Identical",
+   "B": "Essential",
+   "C": "Similar",
+   "D": "Diverse"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Diverse.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-036",
+  "stem": "Select the synonym for \"Rapport.\"",
+  "options": {
+   "A": "Shyness",
+   "B": "Trickiness",
+   "C": "Abandonment",
+   "D": "Affinity"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Affinity.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-037",
+  "stem": "Which word closely relates to \"Effrontery.”",
+  "options": {
+   "A": "Humility",
+   "B": "Prudence",
+   "C": "Consideration",
+   "D": "Chutzpah"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Chutzpah.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-038",
+  "stem": "Determine the word closest in meaning to \"Venial.\"",
+  "options": {
+   "A": "Significant",
+   "B": "Sinless",
+   "C": "Immature",
+   "D": "Justifiable"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Justifiable.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-039",
+  "stem": "Find the term closest in meaning to \"Knotty.\"",
+  "options": {
+   "A": "Straightforward",
+   "B": "Uniform",
+   "C": "Straight",
+   "D": "Tricky"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Tricky.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-040",
+  "stem": "What word closely means \"Abandon.\"",
+  "options": {
+   "A": "Retain",
+   "B": "Forsake",
+   "C": "Complicate",
+   "D": "Hold"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Forsake.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-041",
+  "stem": "Select the word closest in meaning to \"Hierarchical.\"",
+  "options": {
+   "A": "Bureau",
+   "B": "Root",
+   "C": "Grainy",
+   "D": "Stratified"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Stratified.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-042",
+  "stem": "Determine the word closest in meaning to \"Pursue.\"",
+  "options": {
+   "A": "Assist",
+   "B": "Quit",
+   "C": "Avoid",
+   "D": "Hunt"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Hunt.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-043",
+  "stem": "Identify the term most opposite in meaning to \"Fortunate.\"",
+  "options": {
+   "A": "Provident",
+   "B": "Content",
+   "C": "Random",
+   "D": "Adverse"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Adverse.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-044",
+  "stem": "Choose the synonym of \"Trepidation.\"",
+  "options": {
+   "A": "Calmness",
+   "B": "Equanimity",
+   "C": "Balance",
+   "D": "Anxiety"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Anxiety.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-045",
+  "stem": "Select the term that has the same meaning as \"Eschew.\"",
+  "options": {
+   "A": "Feel",
+   "B": "Embrace",
+   "C": "Welcome",
+   "D": "Shun"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Shun.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-047",
+  "stem": "Choose the word that is not similarto \"Incomparable\":",
+  "options": {
+   "A": "Matchless",
+   "B": "Bottom",
+   "C": "Vast",
+   "D": "Bound"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Bottom.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-048",
+  "stem": "What word is equivalent in meaning to \"Cardinal\"?",
+  "options": {
+   "A": "Secondary",
+   "B": "Non-Fundamental",
+   "C": "Non-Basic",
+   "D": "Core"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Core.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-049",
+  "stem": "Which word also means \"Cardinal\"?",
+  "options": {
+   "A": "Auxiliary",
+   "B": "Prehistoric",
+   "C": "Main",
+   "D": "Principal"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Main.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-050",
+  "stem": "Choose the word that best describes the feeling of “Abhor':",
+  "options": {
+   "A": "Admire",
+   "B": "Respect",
+   "C": "Care",
+   "D": "Loathe"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Loathe.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-051",
+  "stem": "Select the term closest in meaning to \"Meek\":",
+  "options": {
+   "A": "Assertive",
+   "B": "Timid",
+   "C": "Brave",
+   "D": "Bold"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Timid.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-052",
+  "stem": "Which word means the same as \"Passé\"?",
+  "options": {
+   "A": "Trendy",
+   "B": "Modern",
+   "C": "Outdated",
+   "D": "Current"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Outdated.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-053",
+  "stem": "What is the correct translation of \"Mon Ami\"?",
+  "options": {
+   "A": "My Friend",
+   "B": "My Companion",
+   "C": "My Enemy",
+   "D": "My Rival"
+  },
+  "answer": "A",
+  "explanation": "Key answer — My Friend.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-054",
+  "stem": "Choose the word that best matches \"Autopsy.\"",
+  "options": {
+   "A": "Post-mortem",
+   "B": "Examination",
+   "C": "Operation",
+   "D": "Dissection"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Post-mortem.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-055",
+  "stem": "Find the word not same in meaning to \"Indolent\":",
+  "options": {
+   "A": "Industrious",
+   "B": "Lazy",
+   "C": "Lethargic",
+   "D": "Passive"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Industrious.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-056",
+  "stem": "Select the term that contrasts most with \"Opportunity\":",
+  "options": {
+   "A": "Closure",
+   "B": "Chance of",
+   "C": "Possibility",
+   "D": "Opening"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Closure.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-057",
+  "stem": "Identify the word closest in meaning to \"Perturbed\":",
+  "options": {
+   "A": "Anxious",
+   "B": "Calm",
+   "C": "Serene",
+   "D": "Relaxed"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Anxious.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-058",
+  "stem": "Which word is similar to \"Antecedent\"?",
+  "options": {
+   "A": "Prior",
+   "B": "Future",
+   "C": "Current",
+   "D": "Later"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Past (Prior).",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-059",
+  "stem": "What is most similar in meaning to \"Bleak\"?",
+  "options": {
+   "A": "Desert",
+   "B": "Useful |",
+   "C": "Hopeful",
+   "D": "Bright"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Desert.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-060",
+  "stem": "Choose the word closest in meaning to | \"Flamboyant\":",
+  "options": {
+   "A": "Ornate",
+   "B": "Plain",
+   "C": "Simple",
+   "D": "Understated"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Ornate.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-061",
+  "stem": "Which term means the opposite of | \"Validate\"?",
+  "options": {
+   "A": "Repudiate",
+   "B": "Confirm",
+   "C": "Sanction",
+   "D": "Approve"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Repudiate.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-062",
+  "stem": "Select the term that is synonymous with “Laborious\":",
+  "options": {
+   "A": "Painstaking",
+   "B": "Easy",
+   "C": "Simple",
+   "D": "Quick"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Painstaking.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-063",
+  "stem": "“Audacious” closest in meaning to?",
+  "options": {
+   "A": "Daredevil",
+   "B": "Reserved",
+   "C": "Cautious",
+   "D": "Shy"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Daredevil.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-064",
+  "stem": "\"Boisterous\" also means:",
+  "options": {
+   "A": "Vociferous",
+   "B": "Quiet",
+   "C": "Subdued",
+   "D": "Calm"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Vociferous.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-065",
+  "stem": "Which word means the same as \"Vivacious\"? 77.",
+  "options": {
+   "A": "Spirited",
+   "B": "Dull",
+   "C": "Lazy",
+   "D": "Idle"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Spirited.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-066",
+  "stem": "Select what best describes \"Arduous\": 78.",
+  "options": {
+   "A": "Strenuous",
+   "B": "Easy",
+   "C": "Light",
+   "D": "Effortless"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Strenuous.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-067",
+  "stem": "What is the meaning of \"Fortnight\"? 79.",
+  "options": {
+   "A": "Two weeks",
+   "B": "A month",
+   "C": "One week",
+   "D": "Ten days"
+  },
+  "answer": "A",
+  "explanation": "Key answer — 2-weeks.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-068",
+  "stem": "Which term defines \"Worldly\"?",
+  "options": {
+   "A": "Temporal",
+   "B": "Spiritual",
+   "C": "Religious",
+   "D": "Heavenly"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Temporal.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-069",
+  "stem": "What also means \"Vacillate\": 81.",
+  "options": {
+   "A": "Waver",
+   "B": "Decide",
+   "C": "Commit",
+   "D": "Choose"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Waver.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-070",
+  "stem": "What is most similar in meaning to \"Digress\"?",
+  "options": {
+   "A": "Deviate",
+   "B": "Focus",
+   "C": "Ramble",
+   "D": "Conclude"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Ramble.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-071",
+  "stem": "Select the term that matches \"Prodigious\":",
+  "options": {
+   "A": "Phenomenal",
+   "B": "Average",
+   "C": "Typical",
+   "D": "Normal"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Phenomenal.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-072",
+  "stem": "Which word is synonymous with \"Assuage\"?",
+  "options": {
+   "A": "UnSoothe",
+   "B": "Aggravate",
+   "C": "Mollify",
+   "D": "Exacerbate"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Mollify.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-073",
+  "stem": "What word is equivalent in meaning to \"Burgeon\"?",
+  "options": {
+   "A": "Flourish",
+   "B": "Decline",
+   "C": "Wither",
+   "D": "Shrivel"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Flourish.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-074",
+  "stem": "Identify the synonym of \"Sober.\"",
+  "options": {
+   "A": "Solemn",
+   "B": "Joyful",
+   "C": "Humorous",
+   "D": "Cheerful"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Solemn.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-075",
+  "stem": "Select the word closest in meaning to \"Giddy\":",
+  "options": {
+   "A": "Merry",
+   "B": "Stable",
+   "C": "Grounded",
+   "D": "Calm 88"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Merry.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-076",
+  "stem": "Choose the term that is closest in meaning to \"Intemperate.\"",
+  "options": {
+   "A": "Excessive",
+   "B": "Moderate",
+   "C": "Minimal",
+   "D": "Adequate"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Excessive.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-077",
+  "stem": "Find the term synonymous with \"Actuate”:",
+  "options": {
+   "A": "Activate",
+   "B": "Halt",
+   "C": "Cease",
+   "D": "Stop"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Activate.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-078",
+  "stem": "What is the antonym of \"Fervent\"?",
+  "options": {
+   "A": "Apathetic",
+   "B": "Passionate",
+   "C": "Zealous",
+   "D": "Ardent"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Apathetic.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-079",
+  "stem": "“Categorical \" closest in meaning to?",
+  "options": {
+   "A": "Building",
+   "B": "Assertive",
+   "C": "Uncertain",
+   "D": ") Unambiguous"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Unambiguous.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-080",
+  "stem": "What is the meaning of the word \"Manacle\"?",
+  "options": {
+   "A": "Wave",
+   "B": "Idol",
+   "C": "Shackle",
+   "D": "Structure"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Shackle.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-081",
+  "stem": "Which word is most similar in meaning to \"Belligerent\"?",
+  "options": {
+   "A": "Engaged in war",
+   "B": "Peaceful",
+   "C": "Timid",
+   "D": "Strong-willed"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Engaged in war.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-082",
+  "stem": "What does the word \"Arid\" mean?",
+  "options": {
+   "A": "Parched",
+   "B": "Wet",
+   "C": "Clear",
+   "D": "Moist"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Parched.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-083",
+  "stem": "Find the word opposite in meaning to \"Vivid\":",
+  "options": {
+   "A": "Fade",
+   "B": "Radiant",
+   "C": "Bright",
+   "D": "Vibrant"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Fade.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-084",
+  "stem": "“Wurst'\" is most commonly associated with:",
+  "options": {
+   "A": "Drinking",
+   "B": "Sausage",
+   "C": "Bread",
+   "D": "Cooking"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Sausage.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-085",
+  "stem": "What is the synonym of \"Expedient\"?",
+  "options": {
+   "A": "Opportune",
+   "B": "Inappropriate",
+   "C": "Ineffective §",
+   "D": "Unhelpful"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Opportune.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-086",
+  "stem": "What does the word \"Cosmopolitan\" mean?",
+  "options": {
+   "A": "Experienced",
+   "B": "Narrow-minded",
+   "C": "Provincial",
+   "D": "Naive"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Experienced.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-087",
+  "stem": "Which term is closest in meaning to \"Listless\"?",
+  "options": {
+   "A": "Languid",
+   "B": "Active",
+   "C": "Energetic",
+   "D": "Motivated"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Languid.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-088",
+  "stem": "What is the closest meaning of \"Wane\"? an",
+  "options": {
+   "A": "Lessen",
+   "B": "Increase |",
+   "C": "Strengthen",
+   "D": "Amplify"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Lessen.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-089",
+  "stem": "Find the word that is closest in meaning to “Flout\":",
+  "options": {
+   "A": "Mock",
+   "B": "Praise",
+   "C": "Compliment",
+   "D": "Approve"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Mock.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-090",
+  "stem": "The phrase \"Brood Over\" most closely means:",
+  "options": {
+   "A": "Ruminate",
+   "B": "Destroy",
+   "C": "Forget",
+   "D": "Enhance"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Ruminate.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-091",
+  "stem": "Which word best matches the meaning of \"Bellicose\"?",
+  "options": {
+   "A": "Aggressive",
+   "B": "Calm",
+   "C": "Passive",
+   "D": "Serene"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Aggressive.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-092",
+  "stem": "What does the word \"Loom\" mean?",
+  "options": {
+   "A": "Hover",
+   "B": "Disappear",
+   "C": "Shrink",
+   "D": "Vanish"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Hover.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-093",
+  "stem": "What is the closest meaning of \"Aberration\"?",
+  "options": {
+   "A": "Delusion",
+   "B": "Clarity",
+   "C": "Consistency",
+   "D": "Normality"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Delusion.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-094",
+  "stem": "Find the closest meaning of “Laggard\":",
+  "options": {
+   "A": "Lounger",
+   "B": "Leader",
+   "C": "Pioneer",
+   "D": "Guide"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Lounger.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-095",
+  "stem": "Choose the antonym of \"Outragecus\":",
+  "options": {
+   "A": "Sensible",
+   "B": "Shocking",
+   "C": "Extreme",
+   "D": "Unbelievable"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Sensible.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-096",
+  "stem": "What is the closest meaning of \"Avarice'?",
+  "options": {
+   "A": "Greed",
+   "B": "Generosity",
+   "C": "Contentment",
+   "D": "Altruism"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Greed.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-097",
+  "stem": "The word \"Oligarchy\" refers to:",
+  "options": {
+   "A": "rule by a few",
+   "B": "Democracy",
+   "C": "Communism",
+   "D": "Socialism"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Rule by a few.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-098",
+  "stem": "Find the antonym of \"Maim\":",
+  "options": {
+   "A": "Adorn *",
+   "B": "Injure",
+   "C": "Harm",
+   "D": "Deface"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Adorn.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-099",
+  "stem": "Choose the opposite of “Conversant\":",
+  "options": {
+   "A": "Ignorant",
+   "B": "Informed",
+   "C": "Acquainted",
+   "D": "Knowledgeable"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Ignorant.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-100",
+  "stem": "What is the closest meaning of \"Infirm\"?",
+  "options": {
+   "A": "Feeble",
+   "B": "Strong",
+   "C": "Robust",
+   "D": "Energetic"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Feeble.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-101",
+  "stem": "What is the closest meaning of \"Bonanza\">",
+  "options": {
+   "A": "Windfall",
+   "B": "Loss",
+   "C": "Deficit",
+   "D": "Shortfall"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Windfall.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-102",
+  "stem": "Which word is closest in closest meaning ro \"Footling\"?",
+  "options": {
+   "A": "Trivial",
+   "B": "Significant",
+   "C": "Important",
+   "D": "Critical"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Trivial.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-103",
+  "stem": "What is the closest meaning of \"Timig’>",
+  "options": {
+   "A": "Shy",
+   "B": "Brave",
+   "C": "Confident",
+   "D": "Bold"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Shy.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-104",
+  "stem": "What is the closest meaning of \"Acrimonious\"?",
+  "options": {
+   "A": "Hostile",
+   "B": "Pleasant",
+   "C": "Agreeable =",
+   "D": "Charming"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Hostile.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-105",
+  "stem": "What is the opposite of \"Ange|\"?",
+  "options": {
+   "A": "Demon",
+   "B": "Saint",
+   "C": "Cherub",
+   "D": "Seraph"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Demon.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-106",
+  "stem": "What is the closest meaning of \"Expletive”>",
+  "options": {
+   "A": "Oath",
+   "B": "Compliment",
+   "C": "Praise",
+   "D": "Acclamation"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Oath.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-107",
+  "stem": "What is the closest meaning of \"Adorable\"?",
+  "options": {
+   "A": "Ambrosial",
+   "B": "Detestable",
+   "C": "Despicable",
+   "D": "Loathsome"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Ambrosial.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-108",
+  "stem": "What does \"Venerable\" mean?",
+  "options": {
+   "A": "Esteemed",
+   "B": "Dangerous",
+   "C": "Ordinary",
+   "D": "Commonplace"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Esteemed.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-109",
+  "stem": "What is the closest meaning of “Fiend?",
+  "options": {
+   "A": "Ogre",
+   "B": "Friend",
+   "C": "Companion =",
+   "D": "Ally"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Ogre.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-110",
+  "stem": "What does the word “Putrefy\" mean?",
+  "options": {
+   "A": "Decay",
+   "B": "Cleanse",
+   "C": "Purify",
+   "D": "Sanitize"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Decay.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-111",
+  "stem": "What is the closest meaning of “Obscene”?",
+  "options": {
+   "A": "Immoral",
+   "B": "Proper",
+   "C": "Appropriate",
+   "D": "Decent"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Immoral.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-112",
+  "stem": "What does \"Foreboding\" closely mean?",
+  "options": {
+   "A": "Premonition",
+   "B": "Hope",
+   "C": "Assurance",
+   "D": "Optimism"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Premonition.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-113",
+  "stem": "What is the closest closest meaning of \"Murky\"?",
+  "options": {
+   "A": "Obscure",
+   "B": "Clear",
+   "C": "Transparent",
+   "D": "Visible"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Obscure.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-114",
+  "stem": "What is the closest meaning of \"Chivalry\"?",
+  "options": {
+   "A": "Valor",
+   "B": "Cowardice",
+   "C": "Fear",
+   "D": "Timidity"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Valor.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-115",
+  "stem": "What does \"Behoove\" mean?",
+  "options": {
+   "A": "Befit",
+   "B": "Oppose",
+   "C": "Mismatch",
+   "D": "Clash"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Befit.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-116",
+  "stem": "What is the closest meaning of \"Captious\"?",
+  "options": {
+   "A": "Finding Faults",
+   "B": "Complimenting",
+   "C": "Agreeable",
+   "D": "Contented"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Finding Faults.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-117",
+  "stem": "What is the meaning of \"Baffle\"?",
+  "options": {
+   "A": "Confuse",
+   "B": "Clarify",
+   "C": "Simplify",
+   "D": "Resolve"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Confuse.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-118",
+  "stem": "What is the meaning of \"Cohere\"?",
+  "options": {
+   "A": "Cling",
+   "B": "Detach",
+   "C": "Separate",
+   "D": "Disconnect"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Cling.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-119",
+  "stem": "What is the meaning of \"Apathy\"?",
+  "options": {
+   "A": "Coldness",
+   "B": "Interest",
+   "C": "Passion",
+   "D": "Enthusiasm"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Coldness.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-120",
+  "stem": "What does \"Agnostic\" mean?",
+  "options": {
+   "A": "Skeptic",
+   "B": "Believer",
+   "C": "Follower",
+   "D": "Disciple"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Skeptic.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-121",
+  "stem": "What is the meaning of \"Acrostic\"?",
+  "options": {
+   "A": "Cipher",
+   "B": "Poem",
+   "C": "Puzzle",
+   "D": "Composition"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Cipher.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-122",
+  "stem": "What is the closest similar meaning of \"Bewilderment' ?",
+  "options": {
+   "A": "Perplexity",
+   "B": "Clarity",
+   "C": "Confidence",
+   "D": "Assurance"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Perplexity.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-123",
+  "stem": "What is \"Oncology\" related to?",
+  "options": {
+   "A": "Study of tumors",
+   "B": "Study of cells",
+   "C": "Study of blood",
+   "D": "Study of genetics"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Study of tumors.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-124",
+  "stem": "What is the similar meaning of \"Dote\"?",
+  "options": {
+   "A": "Flatter",
+   "B": "Neglect",
+   "C": "Criticize",
+   "D": "Denounce"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Flatter.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-125",
+  "stem": "What is the similar meaning of “Teetotaler’?",
+  "options": {
+   "A": "Abstainer",
+   "B": "Drinker",
+   "C": "Consumer",
+   "D": "Smoker"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Abstainer.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-126",
+  "stem": "What does \"Decrepit” mean?",
+  "options": {
+   "A": "Weak",
+   "B": "Strong",
+   "C": "Robust",
+   "D": "Healthy"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Weak.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-127",
+  "stem": "Choose the antonym of \"Exacerbate\":",
+  "options": {
+   "A": "Placate",
+   "B": "Intensify",
+   "C": "Aggravate",
+   "D": "Worsen"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Placate.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-128",
+  "stem": "What is the opposite of \"Caustic\"?",
+  "options": {
+   "A": "Mild",
+   "B": "Bitter",
+   "C": "Harsh",
+   "D": "Cutting"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Mild.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-129",
+  "stem": "What does \"Unnerve\" mean?",
+  "options": {
+   "A": "Dismay",
+   "B": "Calm",
+   "C": "Support",
+   "D": "Encourage"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Dismay.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-130",
+  "stem": "What is the similar meaning of \"Zealot\"?",
+  "options": {
+   "A": "Maniac",
+   "B": "Moderate",
+   "C": "Balanced",
+   "D": "Indifferent"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Maniac.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-131",
+  "stem": "What does \"Conversant\" mean?",
+  "options": {
+   "A": "Acquainted",
+   "B": "Ignorant",
+   "C": "Unaware",
+   "D": "Detached"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Acquainted.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-132",
+  "stem": "What is the similar meaning of \"Bedevil\"?",
+  "options": {
+   "A": "Annoy",
+   "B": "Soothe",
+   "C": "Assist",
+   "D": "Calm"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Annoy.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-133",
+  "stem": "What does \"Courteous\" mean?",
+  "options": {
+   "A": "Affable",
+   "B": "Rude",
+   "C": "Abrasive",
+   "D": "Hostile"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Affable.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-134",
+  "stem": "What is the similar meaning of \"Abiding\"?",
+  "options": {
+   "A": "Enduring",
+   "B": "Temporary",
+   "C": "Fading",
+   "D": "Short-lived"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Enduring.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-135",
+  "stem": "What does \"Strident\" mean?",
+  "options": {
+   "A": "Blatant",
+   "B": "Subtle",
+   "C": "Quiet",
+   "D": "Mild"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Blatant.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-136",
+  "stem": "What does \"Magnanimous” mean?",
+  "options": {
+   "A": "Selfless",
+   "B": "Greedy",
+   "C": "Petty",
+   "D": "Self-centered"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Selfless.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-137",
+  "stem": "What is the similar meaning of “En Rapport’?",
+  "options": {
+   "A": "In agreement with",
+   "B": "At odds with",
+   "C": "In conflict",
+   "D": "Out of sync"
+  },
+  "answer": "A",
+  "explanation": "Key answer — In agreement with.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-138",
+  "stem": "What does \"Ambiguous\" mean?",
+  "options": {
+   "A": "Enigmatic",
+   "B": "Clear",
+   "C": "Definite",
+   "D": "Specific"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Enigmatic.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-139",
+  "stem": "What does \"Meticulous\" mean?",
+  "options": {
+   "A": "Detailed",
+   "B": "Careless",
+   "C": "Hasty",
+   "D": "Reckless"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Detailed.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-140",
+  "stem": "What does \"Surreptitious\" mean?",
+  "options": {
+   "A": "Sneaky",
+   "B": "Open",
+   "C": "Transparent",
+   "D": "Obvious"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Sneaky.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-141",
+  "stem": "What is the similar meaning of \"Trigger-Happy\"?",
+  "options": {
+   "A": "Aggressive",
+   "B": "Peaceful",
+   "C": "Calm",
+   "D": "Passive"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Aggressive.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-142",
+  "stem": "What is the similar meaning of \"Admonish\"?",
+  "options": {
+   "A": "Rebuke",
+   "B": "Praise",
+   "C": "Commend",
+   "D": "Encourage"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Rebuke.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-143",
+  "stem": "What does “Irreproachable\" mean?",
+  "options": {
+   "A": "Exemplary",
+   "B": "Flawed",
+   "C": "Imperfect",
+   "D": "Guilty"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Exemplary.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-144",
+  "stem": "What is the similar meaning of \"Sulky\"?",
+  "options": {
+   "A": "Mean",
+   "B": "Cheerful",
+   "C": "Happy",
+   "D": "Lively"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Mean.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-145",
+  "stem": "What does \"Quest\" mean?",
+  "options": {
+   "A": "Investigate",
+   "B": "Ignore",
+   "C": "Crusade",
+   "D": "Overlook"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Crusade.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-146",
+  "stem": "What does \"Blemish\" mean?",
+  "options": {
+   "A": "Disfigure",
+   "B": "Mend",
+   "C": "Enhance",
+   "D": "Repair"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Disfigure.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-147",
+  "stem": "What is the similar meaning of \"Immaculate\"?",
+  "options": {
+   "A": "Exquisite",
+   "B": "Unclean",
+   "C": "Stained",
+   "D": "Dirty"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Exquisite.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-148",
+  "stem": "What does \"Fetid\" mean?",
+  "options": {
+   "A": "Rancid",
+   "B": "Aromatic",
+   "C": "Pleasant",
+   "D": "Fragrant"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Rancid.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-149",
+  "stem": "What is the similar meaning of \"Diffident'?",
+  "options": {
+   "A": "Meek",
+   "B": "Confident",
+   "C": "Bold",
+   "D": "Assertive"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Meek.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-150",
+  "stem": "What does \"Dauntless\" mean?",
+  "options": {
+   "A": "Gallant",
+   "B": "Fearful",
+   "C": "Timid",
+   "D": "Cautious"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Gallant.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-151",
+  "stem": "What does \"Pusillanimity\"” mean?",
+  "options": {
+   "A": "Cold Feet",
+   "B": "Bravery",
+   "C": "Courage",
+   "D": "Confidence"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Cold Feet.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-152",
+  "stem": "What does \"Thick Skull” mean?",
+  "options": {
+   "A": "Dull",
+   "B": "Bright",
+   "C": "Clever",
+   "D": "Intelligent"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Dull.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-153",
+  "stem": "What is the similar meaning of \"Spurious\"?",
+  "options": {
+   "A": "Pseudo",
+   "B": "Authentic",
+   "C": "Genuine",
+   "D": "Real"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Pseudo.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-154",
+  "stem": "What does \"Baroque\" mean?",
+  "options": {
+   "A": "Florid",
+   "B": "Plain",
+   "C": "Simple",
+   "D": "Minimal"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Florid.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-155",
+  "stem": "What does \"Bona Fide\" mean?",
+  "options": {
+   "A": "Genuine",
+   "B": "Fake",
+   "C": "Counterfeit",
+   "D": "False"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Genuine.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-156",
+  "stem": "What is the similar meaning of \"Fait Accompli\"?",
+  "options": {
+   "A": "Accomplished Fact",
+   "B": "Unfinished Task",
+   "C": "Pending Decision",
+   "D": "Incomplete Work"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Accomplished Fact.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-157",
+  "stem": "What does \"Prodigy\" mean?",
+  "options": {
+   "A": "Whiz",
+   "B": "Amateur",
+   "C": "Novice",
+   "D": "Beginner"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Whiz.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-158",
+  "stem": "What does \"Farce\" mean?",
+  "options": {
+   "A": "Satire",
+   "B": "Tragedy",
+   "C": "Drama",
+   "D": "Solemnity"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Satire.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-159",
+  "stem": "What is the opposite of \"Calm\"?",
+  "options": {
+   "A": "Troubled",
+   "B": "Relaxed",
+   "C": "Peaceful",
+   "D": "Quiet"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Troubled.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-160",
+  "stem": "What is the opposite of \"Hallow\"?",
+  "options": {
+   "A": "Curse",
+   "B": "Bless",
+   "C": "Sanctify",
+   "D": "Praise"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Curse.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-161",
+  "stem": "What is the opposite of \"Precariousness’ °",
+  "options": {
+   "A": "Peace",
+   "B": "Instability",
+   "C": "Uncertainty",
+   "D": "Fragility"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Peace.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-162",
+  "stem": "What is an antonym of \"Lugubrious\"?",
+  "options": {
+   "A": "Joyful",
+   "B": "Melancholy",
+   "C": "Gloomy",
+   "D": "Sorrowful"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Joyful.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-163",
+  "stem": "What is the opposite of \"Foe\"?",
+  "options": {
+   "A": "Friend",
+   "B": "Enemy",
+   "C": "Opponent",
+   "D": "Rival"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Friend.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-164",
+  "stem": "What is the opposite of \"Lofty\"?",
+  "options": {
+   "A": "Humble",
+   "B": "Elevated",
+   "C": "Towering",
+   "D": "Grand"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Humble.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-165",
+  "stem": "What is the antonym of \"impudent\"?",
+  "options": {
+   "A": "Retiring",
+   "B": "Cheeky",
+   "C": "Bold",
+   "D": "Impertinent"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Retiring.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-166",
+  "stem": "What is the opposite of \"Singular\"?",
+  "options": {
+   "A": "Standard",
+   "B": "Unique",
+   "C": "Exceptional",
+   "D": "Uncommon"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Standard.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-167",
+  "stem": "What is the closest opposite of \"Tranquil\"?",
+  "options": {
+   "A": "Inebriated",
+   "B": "Calm",
+   "C": "Serene",
+   "D": "Peaceful"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Inebriated (the others are synonyms of tranquil).",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-168",
+  "stem": "What is the antonym of \"Pit\"?",
+  "options": {
+   "A": "Peak",
+   "B": "Valley",
+   "C": "Gulf",
+   "D": "Chasm"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Peak.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-169",
+  "stem": "What is the opposite of \"Erode\"?",
+  "options": {
+   "A": "Preserve",
+   "B": "Wear",
+   "C": "Corrode",
+   "D": "Diminish"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Preserve.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-170",
+  "stem": "What is the closest similar meaning of . \"Obscure\"?",
+  "options": {
+   "A": "Hidden",
+   "B": "Visible",
+   "C": "Apparent",
+   "D": "Clear"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Hidden.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-171",
+  "stem": "What is the closest similar meaning of \"Obsolete\"?",
+  "options": {
+   "A": "Antediluvian",
+   "B": "Modern",
+   "C": "Contemporary",
+   "D": "Trendy"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Antediluvian.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-172",
+  "stem": "What does \"Arbitrary\" mean?",
+  "options": {
+   "A": "Subjective",
+   "B": "Logical",
+   "C": "Rational",
+   "D": "Deliberate"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Subjective.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-173",
+  "stem": "What is the similar meaning of \"Knave\"?",
+  "options": {
+   "A": "Villain",
+   "B": "Hero",
+   "C": "Honest",
+   "D": "Noble"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Villain.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-174",
+  "stem": "What is the similar meaning of \"Eager\"?",
+  "options": {
+   "A": "Keen",
+   "B": "Indifferent",
+   "C": "Apathetic",
+   "D": "Disinterested"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Keen.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-175",
+  "stem": "What is the best synonym of \"Approbation\"?",
+  "options": {
+   "A": "Consent",
+   "B": "Disapproval",
+   "C": "Criticism",
+   "D": "Objection"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Consent.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-176",
+  "stem": "What is the closest best synonym of \"Fitful\"?",
+  "options": {
+   "A": "Irregular",
+   "B": "Consistent",
+   "C": "Steady",
+   "D": "Stable"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Irregular.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-177",
+  "stem": "What does \"Baleful\" mean?",
+  "options": {
+   "A": "Evil",
+   "B": "Auspicious",
+   "C": "Promising",
+   "D": "Favorable"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Evil.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-178",
+  "stem": "What does \"Procrastination\" closely mean?",
+  "options": {
+   "A": "Early",
+   "B": "Promptness",
+   "C": "Setback",
+   "D": "Haste"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Setback.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-179",
+  "stem": "What is the closest meaning of \"Achromatic\"?",
+  "options": {
+   "A": "Neutral",
+   "B": "Colorful",
+   "C": "Bright",
+   "D": "Vibrant"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Neutral.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-180",
+  "stem": "What is the best synonym of \"Lacuna\"?",
+  "options": {
+   "A": "Filled",
+   "B": "Continuity",
+   "C": "Flow",
+   "D": "Cavity"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Cavity.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-181",
+  "stem": "What does \"Abscond\" mean?",
+  "options": {
+   "A": "Depart secretly",
+   "B": "Stay",
+   "C": "Remain",
+   "D": "Appear"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Depart secretly.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-182",
+  "stem": "What is the best synonym of “Adulterate\"?",
+  "options": {
+   "A": "Taint",
+   "B": "Purify",
+   "C": "Cleanse",
+   "D": "Filter"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Taint.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-183",
+  "stem": "What is the closest best synonym of \"Aggregate\"?",
+  "options": {
+   "A": "Amass",
+   "B": "Separate",
+   "C": "Divide",
+   "D": "Scatter"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Amass.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-184",
+  "stem": "What does \"Aloof\" mean?",
+  "options": {
+   "A": "Snobbish",
+   "B": "Friendly",
+   "C": "Sociable",
+   "D": "Approachable"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Snobbish.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-185",
+  "stem": "What is the least incorrect synonym of \"Analogous\"?",
+  "options": {
+   "A": "Unrelated",
+   "B": "Different",
+   "C": "Opposite",
+   "D": "Consonant"
+  },
+  "answer": "D",
+  "explanation": "Key answer — Consonant.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-186",
+  "stem": "What does \"Apportion\" most closely mean?",
+  "options": {
+   "A": "Praise",
+   "B": "Administer",
+   "C": "Collect",
+   "D": "Amass"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Administer.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-187",
+  "stem": "What is the best synonym of \"Arable\"?",
+  "options": {
+   "A": "Cultivable",
+   "B": "Barren",
+   "C": "Sterile",
+   "D": "Infertile"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Cultivable.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-188",
+  "stem": "What does \"Arbiter\" mean?",
+  "options": {
+   "A": "Mediator",
+   "B": "Opponent",
+   "C": "Judge",
+   "D": "Critic"
+  },
+  "answer": "C",
+  "explanation": "Key answer — Judge.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-189",
+  "stem": "What is the best synonym of \"Arrogate\"?",
+  "options": {
+   "A": "Assume",
+   "B": "Renounce",
+   "C": "Surrender",
+   "D": "Relinquish"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Assume.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-190",
+  "stem": "What does \"Artful\" mean?",
+  "options": {
+   "A": "Clever",
+   "B": "Adroit",
+   "C": "Awkward",
+   "D": "Inept"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Adroit.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-191",
+  "stem": "What is the closest best synonym of “Ascribable\"?",
+  "options": {
+   "A": "Attributable",
+   "B": "Detectable",
+   "C": "Untraceable",
+   "D": "Ambiguous"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Attributable.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-192",
+  "stem": "What does \"Astute\" mean?",
+  "options": {
+   "A": "Incisive",
+   "B": "Foolish",
+   "C": "Rash",
+   "D": "Careless"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Incisive.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-193",
+  "stem": "What is the best synonym of \"Barbaric\"?",
+  "options": {
+   "A": "Savage",
+   "B": "Civilized",
+   "C": "Cultured",
+   "D": "Polished"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Savage.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-194",
+  "stem": "What does \"Bashful\" mean?",
+  "options": {
+   "A": "Shy",
+   "B": "Bold",
+   "C": "Confident",
+   "D": "Assertive"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Shy.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-195",
+  "stem": "What does \"Beckon\" mean?",
+  "options": {
+   "A": "Signal",
+   "B": "Motion",
+   "C": "Dismiss",
+   "D": "Overlook"
+  },
+  "answer": "B",
+  "explanation": "Key answer — Motion.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-196",
+  "stem": "What is the best synonym of \"Bigot\"?",
+  "options": {
+   "A": "Intolerant",
+   "B": "Open-minded",
+   "C": "Tolerant",
+   "D": "Accepting"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Intolerant.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-197",
+  "stem": "What is the best synonym of \"Evident\"?",
+  "options": {
+   "A": "Patent",
+   "B": "Hidden",
+   "C": "Unclear",
+   "D": "Ambiguous"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Patent.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-198",
+  "stem": "What does \"Fascinating\" mean?",
+  "options": {
+   "A": "Beguiling",
+   "B": "Uninteresting",
+   "C": "Dull",
+   "D": "Boring"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Beguiling.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-199",
+  "stem": "What is the best synonym of \"Fleece\"?",
+  "options": {
+   "A": "Defraud",
+   "B": "Protect",
+   "C": "Shield",
+   "D": "Guard"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Defraud.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-syn-200",
+  "stem": "What does \"Flippant\" mean?",
+  "options": {
+   "A": "Facetious",
+   "B": "Serious",
+   "C": "Earnest",
+   "D": "Thoughtful"
+  },
+  "answer": "A",
+  "explanation": "Key answer — Facetious.",
+  "type": "synonym-antonym",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-001",
+  "stem": "Choose the pair whose relationship best matches — Defunct : Life",
+  "options": {
+   "A": "Obese: Weight",
+   "B": "Arid: Desert",
+   "C": "Orderly: Pattern",
+   "D": "Stagnant: Motion"
+  },
+  "answer": "D",
+  "explanation": "The pair are antonyms; defunct is opposite of life, stagnant opposite of motion.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-002",
+  "stem": "Choose the pair whose relationship best matches — Surgeon : Scalpel",
+  "options": {
+   "A": "Quilt: Blanket",
+   "B": "Swim: Float",
+   "C": "Scissors: Cloth",
+   "D": "Walking: Fitness"
+  },
+  "answer": "A",
+  "explanation": "Both items in the pair serve the same purpose (quilt and blanket both for warmth).",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-003",
+  "stem": "Choose the pair whose relationship best matches — Musician : Instrument",
+  "options": {
+   "A": "Sculptor: Chisel",
+   "B": "Baker: Oven",
+   "C": "Carpenter: Cabinet",
+   "D": "Dream: Sleep"
+  },
+  "answer": "A",
+  "explanation": "Second word is the tool used by the worker; a sculptor uses a chisel.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-004",
+  "stem": "Choose the pair whose relationship best matches — Yawn : Boredom",
+  "options": {
+   "A": "Impatience: Rebellion",
+   "B": "Insects: Entomology",
+   "C": "Anger: Madness",
+   "D": "Smile: Amusement"
+  },
+  "answer": "D",
+  "explanation": "A yawn indicates boredom; a smile indicates amusement.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-005",
+  "stem": "Choose the pair whose relationship best matches — Cells : Cytology",
+  "options": {
+   "A": "Insects: Entomology",
+   "B": "Tissues: Morphology",
+   "C": "Diseases: Physiology",
+   "D": "Worms: Ornithology"
+  },
+  "answer": "A",
+  "explanation": "Cytology is the study of cells; entomology is the study of insects.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-006",
+  "stem": "Choose the pair whose relationship best matches — Elevated : Exalted",
+  "options": {
+   "A": "Disorderly: Unfaithful",
+   "B": "Dirty: Filthy",
+   "C": "Promoted: Excellence",
+   "D": "Raise: Commensurate"
+  },
+  "answer": "B",
+  "explanation": "Second word is a higher intensity of the first; filthy is more intense than dirty.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-007",
+  "stem": "Choose the pair whose relationship best matches — Birds : Aves",
+  "options": {
+   "A": "Whale: Fish",
+   "B": "Fish: Water",
+   "C": "Man: Homosapiens",
+   "D": "Lizard: Insect"
+  },
+  "answer": "C",
+  "explanation": "Second word is the class to which the first belongs; man belongs to homosapiens.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-008",
+  "stem": "Choose the pair whose relationship best matches — Badminton : Court",
+  "options": {
+   "A": "Football: Goal",
+   "B": "Skating: Rink",
+   "C": "Cricket: Bat",
+   "D": "Hockey: Stick"
+  },
+  "answer": "B",
+  "explanation": "Second word is the area where the game is played; skating is done in a rink.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-009",
+  "stem": "Choose the pair whose relationship best matches — Dusk : Night",
+  "options": {
+   "A": "Infant: Child",
+   "B": "Afternoon: Evening",
+   "C": "Day: Light",
+   "D": "Walk: Run"
+  },
+  "answer": "A",
+  "explanation": "First word is the initial stage of the second; an infant is the initial stage of a child.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-010",
+  "stem": "Choose the pair whose relationship best matches — Teeth : Chew",
+  "options": {
+   "A": "Eyes: Flicker",
+   "B": "Food: Taste",
+   "C": "Sweater: Heat",
+   "D": "Mind: Think"
+  },
+  "answer": "D",
+  "explanation": "Second word is the function of the first; the function of the mind is to think.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-011",
+  "stem": "Choose the pair whose relationship best matches — Cat : Mouse",
+  "options": {
+   "A": "Horse: Stable",
+   "B": "Trap: Cheese",
+   "C": "Bird: Worm",
+   "D": "Lion: Cage"
+  },
+  "answer": "C",
+  "explanation": "The first feeds on the second; a bird feeds on a worm.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-012",
+  "stem": "Choose the pair whose relationship best matches — Balance : Weigh",
+  "options": {
+   "A": "Satellite: Revolution",
+   "B": "Television: Picture",
+   "C": "Airplane: Height",
+   "D": "Radar: Detection"
+  },
+  "answer": "D",
+  "explanation": "Second word is the purpose the first is used for; a radar is used for detection.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-013",
+  "stem": "Choose the pair whose relationship best matches — Shield : Soldier",
+  "options": {
+   "A": "Book: Rider",
+   "B": "Helmet: Rider",
+   "C": "Stethoscope: Doctor",
+   "D": "Law: Court"
+  },
+  "answer": "B",
+  "explanation": "First word is used by the second for protection; a helmet is used by a rider.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-014",
+  "stem": "Choose the pair whose relationship best matches — Fish : Shoal",
+  "options": {
+   "A": "Whale: Herd",
+   "B": "Shark: School",
+   "C": "Audience: Theatre",
+   "D": "Elephant: Flock"
+  },
+  "answer": "B",
+  "explanation": "Second word is the collective noun for the first; a group of sharks is a school.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-015",
+  "stem": "Choose the pair whose relationship best matches — Canvas : Painter",
+  "options": {
+   "A": "Hammer: Carpenter",
+   "B": "Marble: Sculptor",
+   "C": "Chisel: Wood",
+   "D": "Leather: Shoe"
+  },
+  "answer": "B",
+  "explanation": "The second works on the first; a sculptor works on marble.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-016",
+  "stem": "Choose the pair whose relationship best matches — Pesticide : Plant",
+  "options": {
+   "A": "Vaccination: Body",
+   "B": "Injection: Disease",
+   "C": "Teacher: Student",
+   "D": "Medicine: Cure"
+  },
+  "answer": "A",
+  "explanation": "First protects the second; pesticide protects a plant, vaccination protects the body.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-017",
+  "stem": "Choose the pair whose relationship best matches — Fox : Cunning",
+  "options": {
+   "A": "Ant: Industrious",
+   "B": "Horse: Runner",
+   "C": "Vixen: Cute",
+   "D": "Lion: Weak"
+  },
+  "answer": "A",
+  "explanation": "Second word is the trait attributed to the first; an ant is industrious.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-018",
+  "stem": "Choose the pair whose relationship best matches — Traffic : Roads",
+  "options": {
+   "A": "Airplane: Aerodrome",
+   "B": "Roots: Tree",
+   "C": "Blood: Veins",
+   "D": "Car: Garage"
+  },
+  "answer": "C",
+  "explanation": "First flows through the second; blood flows through veins.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-019",
+  "stem": "Choose the pair whose relationship best matches — Cattle : Drove",
+  "options": {
+   "A": "Chicken: Brood",
+   "B": "Bees: Heap",
+   "C": "Soldier: Crew",
+   "D": "Grain: Bundle"
+  },
+  "answer": "A",
+  "explanation": "Second word is the collective noun for the first; a group of chickens is a brood.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-020",
+  "stem": "Choose the pair whose relationship best matches — Embarrass : Humiliate",
+  "options": {
+   "A": "Gamble: Investment",
+   "B": "Annoy: Exasperate",
+   "C": "Enquire: Ask",
+   "D": "Embezzle: Peculate"
+  },
+  "answer": "B",
+  "explanation": "Second word is a stronger degree of the first; exasperate is more intense than annoy.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-021",
+  "stem": "Choose the pair whose relationship best matches — House : Ceiling",
+  "options": {
+   "A": "Building: Floor",
+   "B": "Hut: Roof",
+   "C": "Grapes: Wine",
+   "D": "Bed: Bedsheet"
+  },
+  "answer": "B",
+  "explanation": "Second word is the topmost covering of the first; a hut has a roof.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-022",
+  "stem": "Choose the pair whose relationship best matches — Fish : Aquarium",
+  "options": {
+   "A": "Child: School",
+   "B": "Bird: Nest",
+   "C": "Bee: Apiary",
+   "D": "Teacher: Hostel"
+  },
+  "answer": "C",
+  "explanation": "Second word is the man-made dwelling for the first; bees are kept in an apiary.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-023",
+  "stem": "Choose the pair whose relationship best matches — Dog : Kennel",
+  "options": {
+   "A": "Sheep: Flock",
+   "B": "Horse: Carriage",
+   "C": "Sports: Stadium",
+   "D": "Cow: Barn"
+  },
+  "answer": "D",
+  "explanation": "Second word is the shelter of the first; a cow is kept in a barn.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-024",
+  "stem": "Choose the pair whose relationship best matches — Practice : Perfection",
+  "options": {
+   "A": "Run: Jump",
+   "B": "Perseverance: Achievement",
+   "C": "Medicine: Treatment",
+   "D": "Examination: Qualification"
+  },
+  "answer": "B",
+  "explanation": "First leads to the second; perseverance leads to achievement.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-025",
+  "stem": "Choose the pair whose relationship best matches — Platform : Train",
+  "options": {
+   "A": "Hotel: Tourist",
+   "B": "Airplane: Aerodrome",
+   "C": "Footpath: Traveler",
+   "D": "Quay: Ship"
+  },
+  "answer": "D",
+  "explanation": "Second word arrives/halts at the first; a ship halts at a quay.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-026",
+  "stem": "Choose the pair whose relationship best matches — Paper : Ream",
+  "options": {
+   "A": "Books: Pile",
+   "B": "Eggs: Dozen",
+   "C": "Food: Packet",
+   "D": "Twigs: Bush"
+  },
+  "answer": "B",
+  "explanation": "Second word is the standard counting unit for the first; eggs are counted in dozens.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-027",
+  "stem": "Choose the pair whose relationship best matches — Sonnet : Poem",
+  "options": {
+   "A": "Chapter: Book",
+   "B": "Lie: Falsehood",
+   "C": "Ballad: Stanza",
+   "D": "Murder: Crime"
+  },
+  "answer": "D",
+  "explanation": "First is a specific type of the second; a murder is a type of crime.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-028",
+  "stem": "Choose the pair whose relationship best matches — Explosion : Destruction",
+  "options": {
+   "A": "Woman: Marriage",
+   "B": "Talk: Exaggeration",
+   "C": "Engagement: Marriage",
+   "D": "Success: Failure"
+  },
+  "answer": "C",
+  "explanation": "First leads to the second; an engagement leads to marriage.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-029",
+  "stem": "Choose the pair whose relationship best matches — Pen : Nib",
+  "options": {
+   "A": "Nut: Bolt",
+   "B": "Radio: Transistor",
+   "C": "Sword: Blade",
+   "D": "Book: Knowledge"
+  },
+  "answer": "C",
+  "explanation": "Second word is the working tip/part of the first; a sword's working part is its blade.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-030",
+  "stem": "Choose the pair whose relationship best matches — Necessity : Invention",
+  "options": {
+   "A": "Language: Conversation",
+   "B": "Price: Commodity",
+   "C": "Nation: Citizens",
+   "D": "Curiosity: Knowledge"
+  },
+  "answer": "D",
+  "explanation": "First gives rise to the second; curiosity gives rise to knowledge.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-031",
+  "stem": "Choose the pair whose relationship best matches — Weight : Kilogram",
+  "options": {
+   "A": "Bushel: Corn",
+   "B": "Mile: Length",
+   "C": "Seconds: Hours",
+   "D": "Distance: Kilometer"
+  },
+  "answer": "D",
+  "explanation": "First is a quantity measured by the unit second; distance is measured in kilometers.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-032",
+  "stem": "Choose the pair whose relationship best matches — Sigh : Relief",
+  "options": {
+   "A": "Sweat: Hot",
+   "B": "Carelessness: Accident",
+   "C": "Trembling: Fear",
+   "D": "Tear: Joy"
+  },
+  "answer": "C",
+  "explanation": "First is a physical sign of the second emotion; trembling is a sign of fear.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-033",
+  "stem": "Choose the pair whose relationship best matches — Ecstasy : Pleasure",
+  "options": {
+   "A": "Mumble: Speak",
+   "B": "Rage: Anger",
+   "C": "Joy: Grief",
+   "D": "Hatred: Affection"
+  },
+  "answer": "B",
+  "explanation": "First is an intense form of the second; rage is intense anger.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-034",
+  "stem": "Choose the pair whose relationship best matches — Branch : Tree",
+  "options": {
+   "A": "Bulb: Filament",
+   "B": "Crest: Wave",
+   "C": "Water: Tap",
+   "D": "Clothes: Cupboard"
+  },
+  "answer": "B",
+  "explanation": "First is a part of the second; a crest is part of a wave.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-035",
+  "stem": "Choose the pair whose relationship best matches — Friendly : Inimical",
+  "options": {
+   "A": "Condemnation: Approval",
+   "B": "Lithosphere: Hydrosphere",
+   "C": "Disappointment: Embarrassment",
+   "D": "Abstain: Refrain"
+  },
+  "answer": "A",
+  "explanation": "The words are antonyms; condemnation is opposite of approval.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-036",
+  "stem": "Choose the pair whose relationship best matches — Implicate : Incriminate",
+  "options": {
+   "A": "Embezzlement: Charge",
+   "B": "Involvement: Malpractice",
+   "C": "Perjury: Fraud",
+   "D": "Exonerate: Acquit"
+  },
+  "answer": "D",
+  "explanation": "The words are synonyms; exonerate means to acquit.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-037",
+  "stem": "Choose the pair whose relationship best matches — Range : Mountain",
+  "options": {
+   "A": "School: Class",
+   "B": "String: Bead",
+   "C": "Point: Line",
+   "D": "Bouquet: Flower"
+  },
+  "answer": "B",
+  "explanation": "First is a continuous series of the second; a string is a series of beads.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-038",
+  "stem": "Choose the pair whose relationship best matches — Chair : Carpenter",
+  "options": {
+   "A": "Medicine: Doctor",
+   "B": "Grass: Gardener",
+   "C": "Radio: Radiologist",
+   "D": "Bridge: Engineer"
+  },
+  "answer": "D",
+  "explanation": "Second word makes the first; an engineer designs/makes a bridge.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-039",
+  "stem": "Choose the pair whose relationship best matches — Revolver : Holster",
+  "options": {
+   "A": "Eye: Eyelid",
+   "B": "Book: Bag",
+   "C": "Nostril: Nose",
+   "D": "Juice: Glass"
+  },
+  "answer": "B",
+  "explanation": "Second word is the casing that holds the first; a bag holds a book.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-040",
+  "stem": "Choose the pair whose relationship best matches — Spring : Summer",
+  "options": {
+   "A": "Fight: Battle",
+   "B": "Adolescence: Youth",
+   "C": "Read: Learn",
+   "D": "Stagger: Walk"
+  },
+  "answer": "B",
+  "explanation": "Second stage follows the first in sequence; youth follows adolescence.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-041",
+  "stem": "Choose the pair whose relationship best matches — Teeth : Dentist",
+  "options": {
+   "A": "Eyes: Oculist",
+   "B": "Legs: Philanthropist",
+   "C": "Sight: Spectator",
+   "D": "Operation: Surgeon"
+  },
+  "answer": "A",
+  "explanation": "Second word is the specialist who treats the first; an oculist treats the eyes.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-042",
+  "stem": "Choose the pair whose relationship best matches — Textile : Mill",
+  "options": {
+   "A": "Coal: Mine",
+   "B": "Eggs: Hen",
+   "C": "Brick: Kiln",
+   "D": "Food: Agriculture"
+  },
+  "answer": "C",
+  "explanation": "Second word is the place where the first is manufactured; bricks are made in a kiln.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-043",
+  "stem": "Choose the pair whose relationship best matches — Modesty : Arrogance",
+  "options": {
+   "A": "Practice: Perfection",
+   "B": "Passion: Emotion",
+   "C": "Cause: Purpose",
+   "D": "Debility: Strength"
+  },
+  "answer": "D",
+  "explanation": "The words are antonyms; debility is opposite of strength.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-044",
+  "stem": "Choose the pair whose relationship best matches — Shoes : Cobbler",
+  "options": {
+   "A": "Food: Kitchen",
+   "B": "Oxygen: Plant",
+   "C": "Education: Teacher",
+   "D": "Spectacles: Optician"
+  },
+  "answer": "D",
+  "explanation": "Second word is the tradesman who makes/repairs the first; an optician makes spectacles.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-045",
+  "stem": "Choose the pair whose relationship best matches — Cool : Cold",
+  "options": {
+   "A": "Gold: Bourne",
+   "B": "Length: Width",
+   "C": "Pretty: Beautiful",
+   "D": "Plant: Tree"
+  },
+  "answer": "C",
+  "explanation": "Second word is a greater degree of the first; beautiful is more than pretty.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-046",
+  "stem": "Choose the pair whose relationship best matches — Wrestler : Arena",
+  "options": {
+   "A": "Assistant: Clerk",
+   "B": "Farmer: Field",
+   "C": "Ring: Finger",
+   "D": "Cricket: Pitch"
+  },
+  "answer": "D",
+  "explanation": "Second word is the place where the first performs; cricket is played on a pitch.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-047",
+  "stem": "Choose the pair whose relationship best matches — Symphony : Music",
+  "options": {
+   "A": "Ode: Prose",
+   "B": "Mural: Painting",
+   "C": "Editorial: Journal",
+   "D": "Preface: Book"
+  },
+  "answer": "B",
+  "explanation": "First is a specific form of the second; a mural is a form of painting.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-048",
+  "stem": "Choose the pair whose relationship best matches — Traitor : Disloyalty",
+  "options": {
+   "A": "Rebel: Defiance",
+   "B": "Executioner: Reliability",
+   "C": "Hope: Pessimism",
+   "D": "Manager: Administration"
+  },
+  "answer": "A",
+  "explanation": "Second word is the trait that defines the first; a rebel is defined by defiance.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-049",
+  "stem": "Choose the pair whose relationship best matches — Arrows : Quiver",
+  "options": {
+   "A": "Money: Bank",
+   "B": "Fear: Tremble",
+   "C": "Coin: Mint",
+   "D": "Sound: Music"
+  },
+  "answer": "A",
+  "explanation": "Second word is where the first is stored; money is stored in a bank.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-ana-050",
+  "stem": "Choose the pair whose relationship best matches — Sound : Muffled",
+  "options": {
+   "A": "Despair: Anger",
+   "B": "Color: Faded",
+   "C": "Moisture: Humid",
+   "D": "Odor: Pungent"
+  },
+  "answer": "B",
+  "explanation": "Second word describes a diminished form of the first; a faded color is diminished.",
+  "type": "analogy",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-001",
+  "stem": "Fate smiles ______ those who persistently struggle with life's harsh realities.",
+  "options": {
+   "A": "At",
+   "B": "Over",
+   "C": "On",
+   "D": "Upon"
+  },
+  "answer": "C",
+  "explanation": "The idiom \"Fate smiles on\" someone means they enjoy good luck.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-002",
+  "stem": "The miser ______ stared at the pile of gold coins before him.",
+  "options": {
+   "A": "Avidly",
+   "B": "Thoughtfully",
+   "C": "Possibly",
+   "D": "Occasionally"
+  },
+  "answer": "A",
+  "explanation": "Avidly means with eager, greedy desire — fitting a miser's gaze on gold.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-003",
+  "stem": "Taking the earlier train will give us the ______ to do some shopping.",
+  "options": {
+   "A": "Chance",
+   "B": "Luck",
+   "C": "Possibility",
+   "D": "Occasion"
+  },
+  "answer": "A",
+  "explanation": "Chance means the opportunity/possibility of something happening.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-004",
+  "stem": "I saw a ______ of cows in the field.",
+  "options": {
+   "A": "Herd",
+   "B": "Enough",
+   "C": "Swarm",
+   "D": "Flock"
+  },
+  "answer": "A",
+  "explanation": "The collective noun for cows is a herd.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-005",
+  "stem": "The grapes are now ______ enough to be harvested.",
+  "options": {
+   "A": "Ready",
+   "B": "Mature",
+   "C": "Ripe",
+   "D": "Advanced"
+  },
+  "answer": "C",
+  "explanation": "A ripe fruit is fully grown and ready to be picked.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-006",
+  "stem": "Success in this exam relies ______ hard work.",
+  "options": {
+   "A": "In",
+   "B": "Over",
+   "C": "For",
+   "D": "On"
+  },
+  "answer": "D",
+  "explanation": "\"Rely on\" is the correct collocation.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-007",
+  "stem": "My uncle decided to take ______ and my sister to the market.",
+  "options": {
+   "A": "I",
+   "B": "Mine",
+   "C": "Me",
+   "D": "Myself"
+  },
+  "answer": "C",
+  "explanation": "As the object of \"take,\" the objective pronoun \"me\" is correct.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-008",
+  "stem": "If you illegally import goods, they may be ______ by customs officials.",
+  "options": {
+   "A": "Possessed",
+   "B": "Punished",
+   "C": "Confiscated",
+   "D": "Fined"
+  },
+  "answer": "C",
+  "explanation": "To confiscate means to seize by authority for legal reasons.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-009",
+  "stem": "Humans do not live by ______ alone.",
+  "options": {
+   "A": "Food",
+   "B": "Bread",
+   "C": "Meals",
+   "D": "Diet"
+  },
+  "answer": "B",
+  "explanation": "The set expression is \"man shall not live by bread alone.\"",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-010",
+  "stem": "Ahmed's behavior is sometimes odd, so no one gets ______ with him.",
+  "options": {
+   "A": "About",
+   "B": "Through",
+   "C": "Along",
+   "D": "Up"
+  },
+  "answer": "C",
+  "explanation": "\"Get along with\" means to have a harmonious relationship.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-011",
+  "stem": "Rida and Ramsha are twins, but they don't look ______.",
+  "options": {
+   "A": "Unique",
+   "B": "Different",
+   "C": "Likely",
+   "D": "Alike"
+  },
+  "answer": "D",
+  "explanation": "Twins are expected to look alike; \"alike\" fits the contrast.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-012",
+  "stem": "Making mistakes is ______; forgiving is divine.",
+  "options": {
+   "A": "Beastly",
+   "B": "Human",
+   "C": "Inhuman",
+   "D": "Natural"
+  },
+  "answer": "B",
+  "explanation": "The proverb is \"to err is human, to forgive divine.\"",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-013",
+  "stem": "The ruling party needs ______ organize itself.",
+  "options": {
+   "A": "Of",
+   "B": "On",
+   "C": "To",
+   "D": "Into"
+  },
+  "answer": "C",
+  "explanation": "\"Needs to\" uses the infinitive to express necessity.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-014",
+  "stem": "______ of old paintings is a task for specialists.",
+  "options": {
+   "A": "Ruling",
+   "B": "Retrieval",
+   "C": "Restoration",
+   "D": "Resumption"
+  },
+  "answer": "C",
+  "explanation": "Restoration is the repair/renovation of damaged artwork.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-015",
+  "stem": "During Eid, shops are ______ of customers.",
+  "options": {
+   "A": "Busy",
+   "B": "Full",
+   "C": "Crowded",
+   "D": "Bubbling"
+  },
+  "answer": "B",
+  "explanation": "\"Full of\" is the correct phrase; \"crowded\" would take \"with.\"",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-016",
+  "stem": "The paths of glory lead ______ to the grave.",
+  "options": {
+   "A": "Straight",
+   "B": "But",
+   "C": "In",
+   "D": "Directly"
+  },
+  "answer": "B",
+  "explanation": "The quotation reads \"The paths of glory lead but to the grave.\"",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-017",
+  "stem": "The phone ______ multiple times before I answered.",
+  "options": {
+   "A": "Was Ringing",
+   "B": "Has Rung",
+   "C": "Had Rung",
+   "D": "Would Ring"
+  },
+  "answer": "C",
+  "explanation": "Past perfect \"had rung\" describes the action completed before \"answered.\"",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-018",
+  "stem": "He got first position because he ______.",
+  "options": {
+   "A": "Was Hard Working For It",
+   "B": "Worked Hardly For It",
+   "C": "Had Worked Hard For It",
+   "D": "Was Working Hard For It"
+  },
+  "answer": "C",
+  "explanation": "Past perfect \"had worked hard\" precedes the past result.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-019",
+  "stem": "Quaid-e-Azam spent his final days ______ Ziarat residency.",
+  "options": {
+   "A": "At",
+   "B": "In",
+   "C": "On",
+   "D": "Across"
+  },
+  "answer": "A",
+  "explanation": "\"At\" is used for a specific place/address such as a residency.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-020",
+  "stem": "For successful negotiations, both sides must be sincere and have ______ in each other.",
+  "options": {
+   "A": "Faith",
+   "B": "Belief",
+   "C": "Substance",
+   "D": "Certainty"
+  },
+  "answer": "A",
+  "explanation": "\"Have faith in\" is the correct collocation.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-021",
+  "stem": "I dislike sitting ______ him because he always smells of garlic.",
+  "options": {
+   "A": "Besides",
+   "B": "Along",
+   "C": "At",
+   "D": "Beside"
+  },
+  "answer": "D",
+  "explanation": "\"Beside\" means next to / at the side of (besides = in addition to).",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-022",
+  "stem": "Some areas of our country are still ______ to the average person.",
+  "options": {
+   "A": "Inaccessible",
+   "B": "Impossible",
+   "C": "Impermeable",
+   "D": "Impenetrable"
+  },
+  "answer": "A",
+  "explanation": "Inaccessible means out of reach or remote.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-023",
+  "stem": "It ______ that Miraal won't be chosen for the position.",
+  "options": {
+   "A": "Feels",
+   "B": "Looks",
+   "C": "Believes",
+   "D": "Seems"
+  },
+  "answer": "D",
+  "explanation": "\"It seems that\" is the idiomatic impersonal construction.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-024",
+  "stem": "Teachers are up ______ significant challenges.",
+  "options": {
+   "A": "For",
+   "B": "Into",
+   "C": "Against",
+   "D": "To"
+  },
+  "answer": "C",
+  "explanation": "\"Up against\" means facing a difficult situation.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-025",
+  "stem": "I haven't seen you ______ a week.",
+  "options": {
+   "A": "Within",
+   "B": "Since",
+   "C": "For",
+   "D": "From"
+  },
+  "answer": "C",
+  "explanation": "\"For\" specifies a duration (a week); \"since\" needs a point in time.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-026",
+  "stem": "I listened, but I didn't understand what he was ______ about.",
+  "options": {
+   "A": "Saying",
+   "B": "Talking",
+   "C": "Telling",
+   "D": "Discussing"
+  },
+  "answer": "B",
+  "explanation": "\"Talking about\" is the correct phrasal usage.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-027",
+  "stem": "The minister's car ______ an accident.",
+  "options": {
+   "A": "Hit",
+   "B": "Drove",
+   "C": "Crashed",
+   "D": "Met"
+  },
+  "answer": "D",
+  "explanation": "\"Met with an accident\" is the idiomatic expression.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-028",
+  "stem": "The members' uncooperative behavior will only ______ the society's image.",
+  "options": {
+   "A": "Spoil",
+   "B": "Improve",
+   "C": "Degrade",
+   "D": "Defame"
+  },
+  "answer": "A",
+  "explanation": "\"Spoil\" fits an image; defame applies to a person's reputation.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-029",
+  "stem": "Sania is intelligent but rather ______.",
+  "options": {
+   "A": "Idealistic",
+   "B": "Generous",
+   "C": "Lazy",
+   "D": "Optimistic"
+  },
+  "answer": "C",
+  "explanation": "\"But rather\" signals a contrasting (negative) trait — lazy.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-030",
+  "stem": "In a relatively unnoticed agreement, Pepsi-Cola has ______ the entire Afghan soft drink market.",
+  "options": {
+   "A": "Occupied",
+   "B": "Conquered",
+   "C": "Swallowed",
+   "D": "Captured"
+  },
+  "answer": "D",
+  "explanation": "The set phrase is \"capture the market.\"",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-031",
+  "stem": "He ______ on wearing the old coat despite his wife's disapproval.",
+  "options": {
+   "A": "Insists",
+   "B": "Persists",
+   "C": "Desists",
+   "D": "Resists"
+  },
+  "answer": "B",
+  "explanation": "\"Persist in\" means to continue in spite of opposition.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-032",
+  "stem": "She ______ a brief appearance at the end of the party.",
+  "options": {
+   "A": "Made",
+   "B": "Put In",
+   "C": "Put Across",
+   "D": "Put Up"
+  },
+  "answer": "B",
+  "explanation": "\"Put in an appearance\" means to attend an event briefly.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-033",
+  "stem": "Life is to death as pleasure is to ______.",
+  "options": {
+   "A": "Poverty",
+   "B": "Suffering",
+   "C": "Anguish",
+   "D": "Pain"
+  },
+  "answer": "D",
+  "explanation": "Life/death and pleasure/pain are antonym pairs.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-034",
+  "stem": "This explains how the Nawaz family has been able to ______ its luxurious lifestyle even though assets have been ______.",
+  "options": {
+   "A": "Keep, Removed",
+   "B": "Afford, Attached",
+   "C": "Develop, Liquidated",
+   "D": "Keep Up, Destroyed"
+  },
+  "answer": "D",
+  "explanation": "\"Keep up\" a lifestyle while assets were \"destroyed\" fits the concessive sense.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-035",
+  "stem": "The machine is difficult to build ______ easy to maintain.",
+  "options": {
+   "A": "But",
+   "B": "And",
+   "C": "For",
+   "D": "If"
+  },
+  "answer": "A",
+  "explanation": "The two halves contrast, so \"but\" connects them.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-036",
+  "stem": "Working beyond your limits will naturally make you ______.",
+  "options": {
+   "A": "Drowsy",
+   "B": "Tired",
+   "C": "Confident",
+   "D": "Giddy"
+  },
+  "answer": "B",
+  "explanation": "Overwork leads to tiredness from spent energy.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-037",
+  "stem": "If you continue lying, I will sue you ______ slander.",
+  "options": {
+   "A": "To",
+   "B": "On",
+   "C": "For",
+   "D": "With"
+  },
+  "answer": "C",
+  "explanation": "\"Sue someone for something\" is the correct construction.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-038",
+  "stem": "His father-in-law ______ him up in business.",
+  "options": {
+   "A": "Put",
+   "B": "Made",
+   "C": "Set",
+   "D": "Built"
+  },
+  "answer": "C",
+  "explanation": "\"Set up\" means to establish someone in a business.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-039",
+  "stem": "______ works of reference are valuable, such as Encyclopedia Britannica.",
+  "options": {
+   "A": "A Few",
+   "B": "Few",
+   "C": "The Few",
+   "D": "Fewer"
+  },
+  "answer": "B",
+  "explanation": "\"Few\" (without \"a\") means very few in number, as intended here.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-040",
+  "stem": "This book is quite similar ______.",
+  "options": {
+   "A": "With \"Treasure Island\"",
+   "B": "Of that film we saw at school",
+   "C": "To the one I read last week",
+   "D": "Than a story told by our teacher"
+  },
+  "answer": "C",
+  "explanation": "\"Similar\" takes the preposition \"to.\"",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-041",
+  "stem": "If our friends can't drive us, we'll need ______ arrangements for the airport.",
+  "options": {
+   "A": "Alternative",
+   "B": "Another",
+   "C": "Alternate",
+   "D": "Possible"
+  },
+  "answer": "A",
+  "explanation": "Alternative is the adjective/noun (alternate is a verb).",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-042",
+  "stem": "Metallic thuds echoed from the market, where ironsmiths were ______ metal pieces.",
+  "options": {
+   "A": "Flattening",
+   "B": "Striking",
+   "C": "Hammering",
+   "D": "Thrashing"
+  },
+  "answer": "C",
+  "explanation": "The heavy metallic thuds come from hammering metal.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-043",
+  "stem": "I haven't eaten an apple ______ a long time.",
+  "options": {
+   "A": "From",
+   "B": "Since",
+   "C": "For",
+   "D": "Until"
+  },
+  "answer": "C",
+  "explanation": "\"For\" specifies an amount of time (a long time).",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-044",
+  "stem": "Parliament granted the new organization ______ judicial power.",
+  "options": {
+   "A": "By",
+   "B": "With",
+   "C": "From",
+   "D": "Through"
+  },
+  "answer": "B",
+  "explanation": "To \"invest/grant with\" power gives someone an authority or quality.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-045",
+  "stem": "Due to the power outage, factories are forced to ______ workers.",
+  "options": {
+   "A": "Throw Away",
+   "B": "Send Off",
+   "C": "Put Off",
+   "D": "Lay Off"
+  },
+  "answer": "D",
+  "explanation": "\"Lay off\" means to discharge workers due to lack of work.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-046",
+  "stem": "Humanity must ______ to stop pollution.",
+  "options": {
+   "A": "Act",
+   "B": "Perform",
+   "C": "Operate",
+   "D": "Behave"
+  },
+  "answer": "A",
+  "explanation": "\"Act\" means to take action, fitting the call to stop pollution.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-047",
+  "stem": "Criminals are imprisoned for their ______.",
+  "options": {
+   "A": "Sins",
+   "B": "Crimes",
+   "C": "Mischiefs",
+   "D": "Wrongdoings"
+  },
+  "answer": "B",
+  "explanation": "Criminals are jailed for crimes; \"sin\" is a religious term.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-048",
+  "stem": "The answer was written ______ blue ink.",
+  "options": {
+   "A": "With",
+   "B": "By",
+   "C": "In",
+   "D": "On"
+  },
+  "answer": "C",
+  "explanation": "We write \"in\" a given ink (medium); \"with\" applies to the pen.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-049",
+  "stem": "Many ______ decisions were made at the meeting.",
+  "options": {
+   "A": "Hectic",
+   "B": "Historic",
+   "C": "Historical",
+   "D": "Histrionic"
+  },
+  "answer": "B",
+  "explanation": "\"Historic\" means momentous/important; \"historical\" merely means of the past.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-gra-050",
+  "stem": "Those who persevere eventually succeed ______ life's challenges.",
+  "options": {
+   "A": "In",
+   "B": "On",
+   "C": "Upon",
+   "D": "About"
+  },
+  "answer": "A",
+  "explanation": "\"Succeed in\" overcoming something is the correct usage.",
+  "type": "sentence-completion",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-001",
+  "stem": "[Passage] Opera refers to a dramatic art form, originating in Europe, in which the emotional content is conveyed to the audience as much through music, both vocal and instrumental, as it is through the lyrics. By contrast, in musical theater an actor's dramatic performance is primary, and the music plays a lesser role. The drama in opera is presented using the primary elements of theater such as scenery, costumes, and acting. However, the words of the opera, or libretto, are sung rather than spoken. The singers are accompanied by a musical ensemble ranging from a small instrumental ensemble to full symphonic orchestra. [Question] It is stated in the reading that:",
+  "options": {
+   "A": "Acting and costumes are secondary to music in musical theater",
+   "B": "Many people find musical theater more captivating than opera",
+   "C": "Music in musical theater is not as important as it is in opera",
+   "D": "An opera requires a huge orchestra as well as a large choir"
+  },
+  "answer": "C",
+  "explanation": "\"By contrast, in musical theater... the music plays a lesser role,\" i.e. less important than in opera.",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-002",
+  "stem": "[Passage] Dolphins are regarded as the friendliest creatures in the sea, and stories of them helping drowning sailors have been common since Roman times. The more we learn about dolphins, the more we realize that their society is more complex than people previously imagined. They look after other dolphins when they are ill, care for pregnant mothers, and protect the weakest in the community, as we do. Some scientists have suggested that dolphins have a language, but it is much more probable that they communicate with each other without needing words. [Question] It is clear from the passage that dolphins:",
+  "options": {
+   "A": "Don't want to be with us as much as we want to be with them",
+   "B": "Are proven to be less intelligent than once thought",
+   "C": "Have a reputation for being friendly to humans",
+   "D": "Are the most powerful creatures that live in the oceans"
+  },
+  "answer": "C",
+  "explanation": "The first line calls dolphins the friendliest creatures, known since Roman times for helping sailors.",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-003",
+  "stem": "[Passage] Naval architects never claim that a ship is unsinkable, but the sinking of the passenger-and-car ferry Estonia in the Baltic surely should never have happened. It was well designed and carefully maintained. It carried the proper number of lifeboats. It had been thoroughly inspected the day of its fatal voyage. Yet hours later, the Estonia rolled over and sank in a cold, stormy night. It went down so quickly that most of those on board, caught in their dark, flooding cabins, had no chance to save themselves. Of those who managed to scramble overboard, only 139 survived. The rest died of hypothermia before the rescuers could pluck them from the cold sea. The final death toll amounted to 912 souls. [Question] One can understand from the reading that:",
+  "options": {
+   "A": "The lifesaving equipment did not work well and lifeboats could not be lowered",
+   "B": "139 people managed to leave the vessel but died in freezing water",
+   "C": "Naval architects claimed that the Estonia was unsinkable",
+   "D": "Most victims were trapped inside the boat as they were in their cabins"
+  },
+  "answer": "D",
+  "explanation": "\"It went down so quickly that most of those on board, caught in their dark, flooding cabins, had no chance to save themselves.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-004",
+  "stem": "[Passage] Erosion of America's farmland by wind and water has been a problem since settlers first put the prairies and grasslands under the plow in the nineteenth century. By the 1930s, more than 282 million acres of farmland were damaged by erosion. After 40 years of conservation efforts, soil erosion has accelerated due to new demands placed on the land by heavy crop production. In the years ahead, soil erosion and the pollution problems it causes are likely to replace petroleum scarcity as the nation's critical natural resource problem. [Question] It is pointed out in the reading that in America:",
+  "options": {
+   "A": "Petroleum is causing heavy soil erosion and pollution problems",
+   "B": "Heavy crop production is necessary to meet the demands and to prevent a disaster",
+   "C": "Soil erosion has been hastened due to the overuse of farming lands",
+   "D": "Water is undoubtedly the largest cause of erosion"
+  },
+  "answer": "C",
+  "explanation": "\"Soil erosion has accelerated due to new demands placed on the land by heavy crop production.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-005",
+  "stem": "[Passage] One of my favorite vacation places is Mexico. I really like the weather there because it never gets cold. The people are very nice too. They never laugh at my bad Spanish. The food is really good. Mexico City is a very interesting place to visit. It has some great museums and lots of fascinating old buildings. The hotels are too expensive to stay but there are more affordable options. For example, you can stay at one of the beach resorts like Acapulco. If you are planning to visit Mexico, you should definitely see the Mayan temples near Merida. [Question] What can you conclude from the paragraph?",
+  "options": {
+   "A": "Hotels are very cheap in Mexico",
+   "B": "The hotels aren't comfortable there",
+   "C": "Hotels are all poor in Mexico",
+   "D": "The hotels in Mexico are pretty expensive"
+  },
+  "answer": "D",
+  "explanation": "\"The hotels are too expensive to stay.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-006",
+  "stem": "[Passage] Last summer, we decided to spend our vacation at the beach because the weather was very hot in the mountains. The travel agent said that traveling by bus was the cheapest way, but we went by plane because it was faster. We wanted to have more time to spend at the beach. The weather was beautiful, and we had a great time. [Question] We decided to go to the beach because:",
+  "options": {
+   "A": "It was cheaper than going to the mountains",
+   "B": "The travel agent said that it was the cheapest",
+   "C": "The weather was hot in mountains",
+   "D": "We wanted to spend time at the beach"
+  },
+  "answer": "C",
+  "explanation": "\"We decided to spend our vacation at the beach because the weather was very hot in the mountains.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-007",
+  "stem": "[Passage] Dear Melissa, I hope you are well. Guess what! I am having a big party next week at my house and I am inviting all my close friends. The theme of the party is going to be Harry Potter, so all must dress accordingly. You would make a great witch! I need to let everyone know by Wednesday since I am throwing the party next Saturday. Sam is going to decorate the house and my mother is going to bake a cake and make lots of food. There is going to be music and dancing as well. John is going to be the DJ. You can stay over at my house. It's going to be great! I hope to see you then. [Question] What kind of an organization is it?",
+  "options": {
+   "A": "It is a slumber party",
+   "B": "It is a costume party",
+   "C": "It is about making cake",
+   "D": "It is a dance party"
+  },
+  "answer": "B",
+  "explanation": "The Harry Potter theme requires everyone to dress accordingly, making it a costume party.",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-008",
+  "stem": "[Passage] Often mistaken for insects, spiders actually belong to a different classification of creatures, called arachnids. They're insects' worst enemies. Although a few species, such as the black widow and the brown recluse, are dangerous, the majority are harmless to humans. Moreover, they can be helpful. Pest control, for example, is just one of the many ways spiders can help us. They kill far more pests than commercial insecticides do. In the future, perhaps if farmers employ armies of spiders to protect their fields, our grocery bills will be lower and our soil and food will have fewer pesticide remains. [Question] Unlike many people think:",
+  "options": {
+   "A": "Spiders can be used in insecticide industry",
+   "B": "The black widow is a dangerous species of the spider",
+   "C": "Spiders are the worst enemy of insects",
+   "D": "A spider is not a kind of insect at all"
+  },
+  "answer": "D",
+  "explanation": "\"Often mistaken for insects, spiders actually belong to a different classification of creatures, called arachnids.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-009",
+  "stem": "[Passage] Dear Marcos, Hi, my name is Rebecca and I am your new pen pal. I'm ten years old, and I live in Barcelona, Spain. I go to the 4th grade in Saint Michael Elementary School. On weekdays, I get up at 6 o'clock. The school starts at 7:30 in the morning. I have my lunch at the school cafeteria and I usually leave around 3:30 in the afternoon. I am good at math, but my favorite subject is science. I like playing basketball and soccer. I also play tennis, and I like swimming. On the weekends, I go to the movie theater with my friends. We like action movies. I usually go to church with my parents on Sundays. [Question] Which statement is correct?",
+  "options": {
+   "A": "Rebecca usually practices the drums on weekdays.",
+   "B": "Rebecca is interested in Science.",
+   "C": "Rebecca has got a music group at school.",
+   "D": "Rebecca and her friends like watching thrillers."
+  },
+  "answer": "B",
+  "explanation": "\"My favorite subject is science.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-010",
+  "stem": "[Passage] Hi, my name's Andriy. I love football, I am a great fan of AC Milan. I have also been interested in cars since I was a child. I'm crazy about driving and I also enjoy fixing cars. When I was ten, I had many toy cars. I would play with them and repair the ones my friends broke. I also used to help my dad fix his car. So, eventually I decided to become a mechanic and open up my own shop. My parents are happy with my choice, too. They think it's important that I pursue a career that I like. I have a bright career now and I really enjoy it. I'm planning to get married soon. My girlfriend is also interested in cars. Who knows, maybe we can run the car shop together with our kids in the future. [Question] Andriy has been interested in cars since:",
+  "options": {
+   "A": "2007",
+   "B": "He was born",
+   "C": "He started driving",
+   "D": "Very young age"
+  },
+  "answer": "D",
+  "explanation": "\"I have also been interested in cars since I was a child.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-011",
+  "stem": "[Passage] Diana, Princess of Wales, became famous when she decided to marry Prince Charles. She became the most photographed person in the world. Everywhere she went, there were photographers taking pictures of her, and people were very interested in her clothes, where she went on holiday and who she was with. They were also interested in the problems between her and her husband. When they divorced she remained very popular. In addition to her image as a 'star', Princess Diana used her influence to attract attention to some charities. She was very sympathetic to all people who were ill and unhappy and dedicated time to helping them and drawing public attention to their problems. She used to visit homeless people regularly and did a lot of work for the National AIDS Trust; she visited people suffering from AIDS. [Question] It is implied in the passage that before her marriage to Prince Charles, Diana was:",
+  "options": {
+   "A": "Widowed by another Prince of Wales",
+   "B": "An unknown figure to public",
+   "C": "Followed by an army of photographers",
+   "D": "One of the victims of the epidemic AIDS"
+  },
+  "answer": "B",
+  "explanation": "She \"became famous when she decided to marry Prince Charles,\" implying she was unknown before.",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-012",
+  "stem": "[Passage] Every summer Nichole goes to the countryside for a month. She stays at her uncle's farm and helps him. She works very hard, but she likes it because she loves to spend time with her cousin Macy. Every morning she wakes up at 6 o'clock; first she collects the eggs and feeds the chickens, then she has breakfast at 6:30 and after breakfast she helps her aunt with the house chores for an hour. She can't wait to spend time with her cousin Macy. They always have a great time together. They climb trees, pick fruits and flowers. They love being outdoors. They come back home before dark and get ready for dinner. After dinner, they go out and feed the animals. Before they go to bed, they watch TV for a little bit or read books. They are always very tired at the end of the day and usually fall asleep watching TV or reading. [Question] Where does Nichole go in summer?",
+  "options": {
+   "A": "She goes to a big city.",
+   "B": "She goes to her uncle's farm.",
+   "C": "She goes to her cousin's hotel.",
+   "D": "She goes camping."
+  },
+  "answer": "B",
+  "explanation": "\"She stays at her uncle's farm and helps him.\"",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-013",
+  "stem": "[Passage] Hi, my name is Amy. I am twelve years old. We have a small toy shop in our neighborhood. My father says Fridays are the busiest day in our toy shop. So, after the school, my mom takes me there to help my dad. That's another reason why I like Fridays. We allow kids to play with the toys when they are in the store. My father says I am responsible for the toys and that I need to watch and make sure nothing breaks. Many kids from my school and neighborhood also come to the shop to look at our new toys. It is always noisy here because it's full of babies and small children. Little girls tend to go for dolls, boys go for cars. Some just want to play with the toys, some actually want to buy them. It's a bit tiring for me, but I like going to the shop and helping my father. [Question] Which of the following questions can you NOT answer?",
+  "options": {
+   "A": "Where is the toy shop located?",
+   "B": "When is the busiest day at the toy shop?",
+   "C": "Why is the toy shop so noisy?",
+   "D": "What's the name of the toy shop?"
+  },
+  "answer": "D",
+  "explanation": "The passage never gives the name of the toy shop.",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-014",
+  "stem": "[Passage] When schools opened in Texas this fall, some favorites were missing from the cafeteria menus. Sodas and candy bars had been banned for grade schoolers, chips and cookies were mini-size. And that perennial favorite, the French fry, was given just one more year before it too will be banned. Howls of protest could be heard everywhere. Principals complained about being forced to act as \"nutrition police.\" Parents and kids traded schoolyard rumors about twinkies being confiscated from lunch boxes. Nearly everyone, addicted to the revenues that vending machines bring in, yelled that there wouldn't be enough money for activities like band camp and choir trips. Angry e-mails poured in to the woman who had imposed the new rules — Texas agriculture commissioner Susan Combs. [Question] It is stated in the passage that both the students and the principals of the schools in Texas:",
+  "options": {
+   "A": "Have the most qualified teaching staff",
+   "B": "Are to commute between the campus and downtown",
+   "C": "Intend to devise new methods of dieting",
+   "D": "Seem to be displeased with the current food policy"
+  },
+  "answer": "D",
+  "explanation": "\"Howls of protest could be heard everywhere\" and principals complained, showing displeasure.",
+  "type": "reading-comprehension",
+  "section": "English"
+ },
+ {
+  "id": "eng-rc-015",
+  "stem": "[Passage] Hi, my name is Joshua. I am a financial adviser. Yesterday I had a very busy day. I woke up at half past six. Waking up was so hard that I needed to wash my face with cold water to open my eyes. Then I went to the kitchen and had a cup of coffee and toast for breakfast. I brushed my teeth, took the trash out, ironed my clothes and got dressed up and left home around seven o'clock. I got on the bus at half past seven to downtown. I got to work at ten to eight. I needed to finish up six reports before noon. At twelve o'clock I had half an hour lunch with my colleagues. After lunch we had a meeting until two o'clock. Then I visited one of my clients at three o'clock to talk about his financial plans. I came back to work at around four o'clock and prepared three more reports. Finally, at six I was able to leave my office and I was exhausted by the time I got home. [Question] Which of the following questions can you NOT answer?",
+  "options": {
+   "A": "Why was Joshua so sleepy?",
+   "B": "How many reports did he finish?",
+   "C": "What time did he have his lunch?",
+   "D": "Why did he visit his client?"
+  },
+  "answer": "A",
+  "explanation": "The passage never explains why Joshua was so sleepy; all other answers are stated.",
+  "type": "reading-comprehension",
+  "section": "English"
+ }
+]

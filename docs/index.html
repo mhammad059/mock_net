@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MET — Mock Entry Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span class="brand">MET</span>
+    <span class="course" id="courseTitle">Mock Entry Test</span>
+    <span class="authbox">
+      <span class="sid" id="studentId">Guest</span>
+      <button class="btn-sm" id="authBtn">Sign in</button>
+    </span>
+  </div>
+
+  <!-- ============ START / INSTRUCTIONS ============ -->
+  <section id="startScreen" class="start">
+    <h1>Mock Entry Test</h1>
+    <p class="sub">Practice interface based on the reference demo. Set up your test below.</p>
+
+    <div class="bankinfo">
+      <div class="card"><div class="num" id="engAvail">–</div><div class="lbl">English questions available</div></div>
+      <div class="card"><div class="num" id="mathAvail">–</div><div class="lbl">Math questions available</div></div>
+      <div class="card"><div class="num" id="totalAvail">–</div><div class="lbl">Total in bank</div></div>
+    </div>
+
+    <div class="field">
+      <label>English questions <span class="hint">(how many to include)</span></label>
+      <input type="number" id="engCount" min="0" value="20">
+    </div>
+    <div class="field">
+      <label>Math questions <span class="hint">(how many to include)</span></label>
+      <input type="number" id="mathCount" min="0" value="20">
+    </div>
+    <div class="field">
+      <label>Time limit <span class="hint">(minutes)</span></label>
+      <input type="number" id="timeLimit" min="1" value="40">
+    </div>
+    <div class="field radiorow">
+      <label style="font-weight:bold">Time limit type</label>
+      <label><input type="radio" name="limitMode" value="hard" checked> Hard — test ends when time is up</label>
+      <label><input type="radio" name="limitMode" value="soft"> Soft — continue into overtime; marks snapshot taken at the limit</label>
+    </div>
+
+    <div class="err" id="startErr"></div>
+    <button class="btn" id="startBtn">Start Test</button>
+    <button class="btn secondary" id="viewLogsBtn">View Past Logs</button>
+  </section>
+
+  <!-- ============ TEST ENGINE ============ -->
+  <section id="testScreen" class="hidden">
+    <div class="tabs" id="tabs">
+      <div class="tab active" data-sec="English">English <span class="count" id="tabEngCount"></span></div>
+      <div class="tab" data-sec="Math">Math <span class="count" id="tabMathCount"></span></div>
+      <div class="tab reviewtab" data-sec="Review">Review <span class="count" id="tabReviewCount"></span></div>
+    </div>
+
+    <div class="snapshot hidden" id="snapshotBar"></div>
+
+    <div class="qheader">
+      <span class="qno" id="qNo">1 of 20</span>
+      <div class="timerbox" id="timerBox"><span class="t" id="timer">--:--</span><span class="tl">Remaining</span></div>
+      <span class="marks">Marks: <b id="marks">1</b></span>
+    </div>
+
+    <div class="qbody">
+      <div class="stem" id="stem"></div>
+      <div id="options"></div>
+    </div>
+
+    <div class="controls">
+      <button class="btn secondary" id="prevSecBtn">&laquo; Prev Section</button>
+      <button class="btn secondary" id="prevBtn">&larr; Previous</button>
+      <button class="btn" id="saveBtn">Save</button>
+      <button class="btn secondary" id="nextBtn">Next &rarr;</button>
+      <button class="btn secondary" id="nextSecBtn">Next Section &raquo;</button>
+      <label class="flagchk"><input type="checkbox" id="flagChk"> Mark for Review</label>
+      <span class="savedtag hidden" id="savedTag">Saved</span>
+      <span class="flaggedtag hidden" id="flaggedTag">Flagged</span>
+      <span class="unsavedtag hidden" id="unsavedTag">Not saved</span>
+      <span class="spacer"></span>
+      <button class="btn warn" id="submitBtn">Submit Test</button>
+    </div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section id="resultsScreen" class="results hidden">
+    <h1>Result</h1>
+    <div class="scoregrid">
+      <div class="scorecard eng"><div class="big" id="rEng">0/0</div><div class="small">English</div></div>
+      <div class="scorecard math"><div class="big" id="rMath">0/0</div><div class="small">Math</div></div>
+      <div class="scorecard total"><div class="big" id="rTotal">0/0</div><div class="small">Total marks (+1 each, no negative)</div></div>
+    </div>
+    <p id="rMeta" class="sub"></p>
+    <div id="saveGate"></div>
+    <div id="snapshotResult"></div>
+    <h3>Question breakdown</h3>
+    <p class="hint" style="color:#777">Wrong and unanswered questions are links — click one to see the question, correct answer and explanation.</p>
+    <table class="restable" id="breakdown"><thead>
+      <tr><th>#</th><th>Section</th><th>Your answer</th><th>Correct</th><th>Result</th><th>Flagged</th></tr>
+    </thead><tbody></tbody></table>
+    <p style="margin-top:18px">
+      <button class="btn" id="againBtn">New Test</button>
+      <button class="btn secondary" id="resToLogsBtn">View All Logs</button>
+      <button class="btn secondary" id="resExportMd">Export .md</button>
+      <button class="btn secondary" id="resExportJson">Export JSON</button>
+    </p>
+  </section>
+
+  <!-- ============ LOGS LIST ============ -->
+  <section id="logsScreen" class="results hidden">
+    <h1>Your Test Logs</h1>
+    <p class="sub">Every submitted test is saved here. Click a run to review it question by question.</p>
+    <table class="restable" id="logsTable"><thead>
+      <tr><th>When</th><th>English</th><th>Math</th><th>Total</th><th>Mode</th></tr>
+    </thead><tbody></tbody></table>
+    <p style="margin-top:18px"><button class="btn secondary" id="logsBackBtn">&larr; Back</button></p>
+  </section>
+
+  <!-- ============ SINGLE RUN VIEW ============ -->
+  <section id="runViewScreen" class="results hidden">
+    <h1 id="rvTitle">Test Log</h1>
+    <div class="scoregrid">
+      <div class="scorecard eng"><div class="big" id="rvEng">0/0</div><div class="small">English</div></div>
+      <div class="scorecard math"><div class="big" id="rvMath">0/0</div><div class="small">Math</div></div>
+      <div class="scorecard total"><div class="big" id="rvTotal">0/0</div><div class="small">Total marks (+1 each, no negative)</div></div>
+    </div>
+    <p id="rvMeta" class="sub"></p>
+    <div id="rvSnapshot"></div>
+    <h3>Question breakdown</h3>
+    <p class="hint" style="color:#777">Wrong and unanswered questions are links — click one to see the question, correct answer and explanation.</p>
+    <table class="restable" id="rvBreakdown"><thead>
+      <tr><th>#</th><th>Section</th><th>Your answer</th><th>Correct</th><th>Result</th><th>Flagged</th></tr>
+    </thead><tbody></tbody></table>
+    <p style="margin-top:18px">
+      <button class="btn secondary" id="rvBackBtn">&larr; Back to Logs</button>
+      <button class="btn secondary" id="rvExportMd">Export .md</button>
+      <button class="btn secondary" id="rvExportJson">Export JSON</button>
+    </p>
+  </section>
+</div>
+
+<!-- ============ QUESTION DETAIL MODAL ============ -->
+<div id="qModal" class="modal hidden">
+  <div class="modal-card">
+    <button class="modal-close" id="qmClose" aria-label="Close">&times;</button>
+    <h3 id="qmTitle">Question</h3>
+    <div class="stem" id="qmStem"></div>
+    <div id="qmOptions"></div>
+    <div id="qmExpWrap" class="qmexp hidden"><b>Explanation:</b> <span id="qmExp"></span></div>
+  </div>
+</div>
+
+<!-- ============ SIGN IN / SIGN UP MODAL ============ -->
+<div id="authModal" class="modal hidden">
+  <div class="modal-card modal-narrow">
+    <button class="modal-close" id="authClose" aria-label="Close">&times;</button>
+    <h3 id="authTitle">Sign in</h3>
+    <p class="sub" id="authBlurb">Sign in to save your runs and see your log history. You can keep practising without an account.</p>
+    <div class="field"><label>Email</label><input type="email" id="authEmail" autocomplete="email"></div>
+    <div class="field"><label>Password</label><input type="password" id="authPassword" autocomplete="current-password"></div>
+    <div class="err" id="authErr"></div>
+    <button class="btn" id="authSubmit">Sign in</button>
+    <p class="authswitch"><span id="authSwitchText">Need an account?</span>
+      <a href="#" id="authSwitch">Sign up</a></p>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
